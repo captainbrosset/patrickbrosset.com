@@ -1,6 +1,6 @@
 ---
 layout: article.njk
-title: "New in Edge for developers – Create better components and make your site agent-ready"
+title: "New in Edge for developers – September 2026"
 tags: article
 date: 2026-09-21
 excerpt: "Checkout my team's latest web platform updates in Edge and Chromium. OpaqueRange API, referenceTarget, aria-actions, window-drag, WebMCP, Profiler markers, and more!"

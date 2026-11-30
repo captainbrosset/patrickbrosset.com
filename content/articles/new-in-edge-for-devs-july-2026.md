@@ -1,6 +1,6 @@
 ---
 layout: article.njk
-title: "New in Edge for developers – Style layout gaps, improve keyboard accessibility and migrate your PWA to a new origin"
+title: "New in Edge for developers – July 2026"
 tags: article
 date: 2026-07-07
 excerpt: "Welcome to New in Edge for developers, a new series featuring recent web platform updates in Microsoft Edge that help web developers build better sites and apps, new experimental features, and highlights from the broader web ecosystem."
