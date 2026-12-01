@@ -1,6 +1,6 @@
 ---
 layout: article.njk
-title: Constructing ClipboardItems from strings and Promises
+title: Construct Clipboard Items from strings and Promises
 tags: article
 hasCode: true
 date: 2025-02-12

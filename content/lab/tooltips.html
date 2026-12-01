@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Built-in tooltips</title>
+  <style>
+    html {
+      font-size: 1em;
+    }
+
+    body {
+      font-family: system-ui;
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Tooltips</h1>
+
+  <p>Using popover, anchor positioning, and interest invokers together provide a great built-in solution for tooltips on the web. No JavaScript needed.</p>
+  <p>This experiment adds a JavaScript polyfill for <code>tooltip</code> on links and buttons, and <code>::tooltip</code> in CSS. It requires native support for popovers, interest invokers, and anchor positioning.</p>
+  
+  <style>
+    [tooltip] {
+      /* Customize the appearance and disappearance delay of the tooltip. */
+      interest-delay: .1s .1s;
+      font-size: 1rem;
+      font-family: inherit;
+    }
+
+    ::tooltip {
+      /* Style the tooltip. */
+      background: #333;
+      color: #fff;
+      border: 0;
+      border-radius: .25rem;
+      padding: .25rem .5rem;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      font-size: .75rem;
+
+      /* Position the tooltip relative to its anchor element (the relationship is auto provided). */
+      position-area: bottom;
+      position-try-fallbacks: flip-block flip-inline;
+      margin: .5rem;
+    }
+  </style>
+  <button tooltip="More information about the button here.">Hover me, I have more to say</button>
+
+  <p>
+    <button tooltip="Save">Save</button>
+    <button tooltip="Copy to clipboard.">Copy</button>
+    <button tooltip="Undo your last change without affecting earlier edits.">Undo</button>
+    <button tooltip="Create a link that you can send to other people so they can view this project. Your original files will remain private.">Share</button>
+    <button tooltip="Download all of the files in this project as a single ZIP archive. The archive includes your images, documents, and saved settings, so you can keep a local backup or move the project to another computer. Large projects may take a little longer to prepare.">Export all files</button>
+  </p>
+
+  <p>
+    <button aria-label="Search" tooltip="Search">
+      <span aria-hidden="true">&#128269;</span>
+    </button>
+    <button aria-label="Settings" tooltip="Adjust the appearance, notifications, and other preferences for this project.">
+      <span aria-hidden="true">&#9881;</span>
+    </button>
+    <button aria-label="Add to favorites" tooltip="Add to favorites so you can find this project quickly next time.">
+      <span aria-hidden="true">&#9734;</span>
+    </button>
+    <button aria-label="Help" tooltip="Learn how to get started, explore keyboard shortcuts, and find answers to common questions. If you need more help, the guide also explains how to contact support and include useful details about the problem you are seeing.">
+      <span aria-hidden="true">&#9432;</span>
+    </button>
+  </p>
+
+  <script type="module">
+    const tooltips = new Map();
+    let nextId = 0;
+
+    for (const host of document.querySelectorAll("a[tooltip], button[tooltip]")) {
+      const tooltip = document.createElement("div");
+      do {
+        tooltip.id = `tooltip-${++nextId}`;
+      } while (document.getElementById(tooltip.id));
+      tooltip.setAttribute("popover", "hint");
+      tooltip.setAttribute("role", "tooltip");
+      tooltip.textContent = host.getAttribute("tooltip");
+      host.setAttribute("interestfor", tooltip.id);
+      host.after(tooltip);
+      tooltips.set(host, tooltip);
+    }
+
+    // Read the source: unknown pseudo-elements are discarded from the CSSOM.
+    const marker = "[data-tooltip-polyfill-pseudo]";
+
+    function splitSelectors(selectorText) {
+      const selectors = [];
+      let start = 0;
+      let depth = 0;
+      let quote = "";
+
+      for (let i = 0; i < selectorText.length; i++) {
+        const char = selectorText[i];
+        if (char === "\\") {
+          i++;
+        } else if (quote) {
+          if (char === quote) quote = "";
+        } else if (char === '"' || char === "'") {
+          quote = char;
+        } else if (char === "(" || char === "[") {
+          depth++;
+        } else if (char === ")" || char === "]") {
+          depth--;
+        } else if (char === "," && depth === 0) {
+          selectors.push(selectorText.slice(start, i).trim());
+          start = i + 1;
+        }
+      }
+      selectors.push(selectorText.slice(start).trim());
+      return selectors;
+    }
+
+    function rewriteRules(rules) {
+      const css = [];
+      for (const rule of rules) {
+        if (rule instanceof CSSStyleRule && rule.selectorText.includes(marker)) {
+          const selectors = splitSelectors(rule.selectorText).flatMap(selector => {
+            const index = selector.indexOf(marker);
+            if (index === -1) return [selector];
+
+            const prefix = selector.slice(0, index);
+            const hostSelector = prefix.trim()
+              ? prefix + (/[\s>+~]$/.test(prefix) ? "*" : "")
+              : "*";
+            const suffix = selector.slice(index + marker.length);
+            return Array.from(tooltips)
+              .filter(([host]) => host.matches(hostSelector))
+              .map(([, tooltip]) => `#${tooltip.id}${suffix}`);
+          });
+          rule.selectorText = selectors.join(", ") || ":not(*)";
+          css.push(rule.cssText);
+        } else if (rule.cssRules && !(rule instanceof CSSStyleRule)) {
+          const children = rewriteRules(rule.cssRules);
+          const prelude = rule.cssText.slice(0, rule.cssText.indexOf("{"));
+          css.push(`${prelude}{${children}}`);
+        } else {
+          css.push(rule.cssText);
+        }
+      }
+      return css.join("\n");
+    }
+
+    for (const sheet of Array.from(document.styleSheets)) {
+      const owner = sheet.ownerNode;
+      if (!(owner instanceof HTMLStyleElement || owner instanceof HTMLLinkElement)) continue;
+      if (sheet.disabled) continue;
+
+      try {
+        let source;
+        if (owner instanceof HTMLStyleElement) {
+          source = owner.textContent;
+        } else {
+          const response = await fetch(sheet.href);
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          source = await response.text();
+        }
+        if (!source.includes("::tooltip")) continue;
+
+        // Leave strings and comments intact while making tooltip selectors parseable.
+        const parseable = source.replace(
+          /\/\*[\s\S]*?\*\/|"(?:\\[\s\S]|[^"\\])*"|'(?:\\[\s\S]|[^'\\])*'|::tooltip(?![\w-])/g,
+          token => token === "::tooltip" ? marker : token
+        );
+        const external = owner instanceof HTMLLinkElement;
+        const parser = document.createElement("style");
+        parser.media = "not all";
+        parser.textContent = parseable;
+        owner.after(parser);
+        let css;
+        let rules;
+        try {
+          css = rewriteRules(parser.sheet.cssRules);
+          rules = Array.from(parser.sheet.cssRules, rule => rule.cssText);
+        } finally {
+          parser.remove();
+        }
+        if (external) {
+          // Keep the original stylesheet's position and base URL for relative resources.
+          for (let i = sheet.cssRules.length - 1; i >= 0; i--) sheet.deleteRule(i);
+          for (const [index, rule] of rules.entries()) sheet.insertRule(rule, index);
+        } else {
+          owner.textContent = css;
+        }
+      } catch (error) {
+        console.error("Tooltip polyfill could not rewrite stylesheet:", sheet.href || owner, error);
+      }
+    }
+  </script>
+</body>
+</html>

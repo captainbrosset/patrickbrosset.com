@@ -410,13 +410,13 @@ body:is(.home, .articles, .talks, .labs) {
           >figure {
             float: inline-end;
             inline-size: calc((100% - .75rem) * .6);
-            margin-inline-start: .75rem;
+            margin-inline-start: 0;
             margin-block-end: .5rem;
           }
 
           >h2 {
             box-sizing: border-box;
-            inline-size: calc((100% - .75rem) * .4 + 1.5rem);
+            inline-size: calc((100% - .75rem) * .4 + 1.2rem);
           }
 
           >time,
