@@ -53,6 +53,11 @@ hr {
   margin-block: 2rem;
 }
 
+button, input, select {
+  font-size: inherit;
+  font-family: inherit;
+}
+
 code:not(pre code, :is(h1, h2, h3, h4, h5, h6, a) code) {
   background: color-mix(in srgb, var(--muted-color) 12%, transparent);
   padding-block: .1em;
@@ -151,16 +156,6 @@ ol {
 ul li::marker {
   content: "⋇ ";
   color: var(--main-color);
-}
-
-@counter-style numbers {
-  system: fixed;
-  symbols: "₀" "₁" "₂" "₃" "₄" "₅" "₆" " ₇" "₈" "₉";
-  suffix: " ";
-}
-
-ol {
-  list-style: numbers;
 }
 
 ol li::marker {

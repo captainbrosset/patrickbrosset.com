@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <style>
+    #rain { opacity: calc(1 - env(--snow, 0)); }
+    #snow { opacity: env(--snow, 0); }
+    .more { opacity: clamp(0, calc(env(--intensity, 1) - 1), 1); }
+    .most { opacity: clamp(0, calc(env(--intensity, 1) - 2), 1); }
+  </style>
+  <defs>
+    <path id="flake" d="M0 -4V4M-3.5 -2L3.5 2M-3.5 2L3.5 -2"/>
+  </defs>
+  <path d="M25 42a12 12 0 0 1-1-24 19 19 0 0 1 36-2 13 13 0 1 1 11 26Z" fill="#cbd5e1" stroke="#475569" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="none" stroke="#0369a1" stroke-width="3" stroke-linecap="round">
+    <g id="rain" transform="translate(-4 0)">
+      <path d="M30 53L26 61M50 53L46 61M70 53L66 61"/>
+      <path class="more" d="M25 69L21 77M45 69L41 77M65 69L61 77"/>
+      <path class="most" d="M35 61L31 69M55 61L51 69M75 61L71 69"/>
+    </g>
+    <g id="snow" stroke-width="2">
+      <use href="#flake" x="28" y="56"/>
+      <use href="#flake" x="48" y="56"/>
+      <use href="#flake" x="68" y="56"/>
+      <g class="more">
+        <use href="#flake" x="23" y="76"/>
+        <use href="#flake" x="43" y="76"/>
+        <use href="#flake" x="63" y="76"/>
+      </g>
+      <g class="most">
+        <use href="#flake" x="36" y="66"/>
+        <use href="#flake" x="56" y="66"/>
+        <use href="#flake" x="76" y="66"/>
+      </g>
+    </g>
+  </g>
+</svg>

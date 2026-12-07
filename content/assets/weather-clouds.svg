@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <style>
+    .cloud { opacity: clamp(0, env(--cloud-cover, 0), 1); }
+    .more { opacity: clamp(0, calc(env(--cloud-cover, 0) - 1), 1); }
+    .most { opacity: clamp(0, calc(env(--cloud-cover, 0) - 2), 1); }
+  </style>
+  <defs>
+    <path id="cloud" d="M18 29a9 9 0 0 1-1-18 14 14 0 0 1 27-1 10 10 0 1 1 8 19Z"/>
+  </defs>
+  <g stroke="#d97706" stroke-width="3" stroke-linecap="round">
+    <path d="M33 8V13M33 53V58M8 33H13M53 33H58M15 15L19 19M47 47L51 51M15 51L19 47M47 19L51 15"/>
+    <circle cx="33" cy="33" r="14" fill="#fbbf24"/>
+  </g>
+  <g fill="#e2e8f0" stroke="#475569" stroke-width="2.5" stroke-linejoin="round">
+    <use class="cloud" href="#cloud" x="26" y="26"/>
+    <use class="more" href="#cloud" x="0" y="12"/>
+    <use class="most" href="#cloud" x="8" y="45"/>
+  </g>
+</svg>
