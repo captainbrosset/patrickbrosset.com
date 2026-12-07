@@ -8,7 +8,7 @@ thumbnail: "/assets/"
 altText: ""
 ---
 
-SVG is really cool and can be styled by using CSS. At least, up to a point. When you want to display your SVG by using it as the source of an `<img>` tag, or as the URL of a CSS `background-image` property, your styling options become severaly limited. Suddenly, your SVG is a blackbox, a static image which you can't style anymore.
+SVG is really cool and can be styled by using CSS. At least, up to a point. When you want to display your SVG by using it as the source of an `<img>` tag, or as the URL of a CSS `background-image` property, your styling options become severely limited. Suddenly, your SVG is a black box, a static image which you can't style anymore.
 
 But what if that wasn't the case anymore? What if your SVG, no matter how it's being used, could accept arguments from the outside?
 
@@ -32,7 +32,7 @@ But what if you really wanted to use an `<img>` tag?
 
 That's where link parameters come in. With link parameters, you don't need to change the way your SVG file is embedded on the site just because you want to style it. You can display it as an `<img>` tag or a `background-image`, and still customize it from CSS.
 
-The link parameters feature consistsof three mechanisms which allow you to pass any parameter you want to the CSS inside of an external SVG resource. The three mechanisms are:
+The link parameters feature consists of three mechanisms which allow you to pass any parameter you want to the CSS inside of an external SVG resource. The three mechanisms are:
 
 1. The [`link-parameters`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/link-parameters) CSS property, which is the most obvious one.
 
@@ -72,7 +72,7 @@ Link parameters are coming to all major browser engines:
 
 * Firefox has [early support](https://bugzilla.mozilla.org/show_bug.cgi?id=2022783) in Nightly.
 * WebKit is [working on it](https://github.com/WebKit/WebKit/pull/82432).
-* For Chromium, my colleague Rahul Singh on the Edge team is also [working on it too](https://chromium-review.googlesource.com/c/chromium/src/+/8281546). In fact, you can already use the feature locally for testing:
+* For Chromium, my colleague Rahul Singh on the Edge team is [working on it too](https://chromium-review.googlesource.com/c/chromium/src/+/8281546). In fact, you can already use the feature locally for testing:
   1. Open a recent Chromium-based browser.
   1. Go to `about:flags`.
   1. Search for **Experimental Web Platform features**.
@@ -97,7 +97,7 @@ Now let's review a few use cases.
 
 ## The most common use case: passing colors
 
-In [What's missing from SVG](/articles/2026-06-22-whats-missing-from-svg/), styling and theming external SVG assets was the most common thing that developers wanted to do, especially to set theme colors or pass the value of the `currentColor` CSS variable. So, let's see this is action first.
+In [What's missing from SVG](/articles/2026-06-22-whats-missing-from-svg/), styling and theming external SVG assets was the most common thing that developers wanted to do, especially to set theme colors or pass the value of the `currentColor` CSS keyword. So, let's see this in action first.
 
 We'll use this SVG image:
 
@@ -124,7 +124,7 @@ And the SVG code itself looks like this:
 </svg>
 ```
 
-The SVG file contains a `<style>` block which defines the default fill and stroke colors for the path, but also allows these colors to be overridden by using a couple of environment variables: `--fill-color` and `--stroke-color`. The [`env()` CSS function](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/env) is not new, it was introduced several years ago to allow different devices to provide device-specific values for certain CSS properties.
+The SVG file contains a `<style>` block which defines the default fill and stroke colors for the path, but also allows these colors to be overridden by using a couple of environment variables: `--fill-color` and `--stroke-color`. The [`env()` CSS function](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/env) is not new. It was introduced several years ago to allow different devices to provide device-specific values for certain CSS properties.
 
 Right now, these environment variables do nothing, and the default colors are used.
 
@@ -175,7 +175,7 @@ One single SVG, infinite combinations. Each P below uses the exact same image fi
   <img src="/assets/themable-p.svg" alt="P with a navy fill and sky blue stroke" style="link-parameters: param(--fill-color: navy), param(--stroke-color: lightskyblue);">
   <img src="/assets/themable-p.svg" alt="P with a dark green fill and mint stroke" style="link-parameters: param(--fill-color: darkgreen), param(--stroke-color: aquamarine);">
   <img src="/assets/themable-p.svg" alt="P with an indigo fill and plum stroke" style="link-parameters: param(--fill-color: indigo), param(--stroke-color: plum);">
-  <img src="/assets/themable-p.svg" alt="P with a dark red fill and gold stroke" style="link-parameters: param(--fill-color: red), param(--stroke-color: gold);">
+  <img src="/assets/themable-p.svg" alt="P with a red fill and gold stroke" style="link-parameters: param(--fill-color: red), param(--stroke-color: gold);">
 </div>
 
 ## Using link parameters for easy-to-use sprite sheets
@@ -215,7 +215,7 @@ But you give your SVG some special powers:
 </svg>
 ```
 
-There's a few things to understand about the code here, so let's take them one by one:
+There are a few things to understand about the code here, so let's take them one by one:
 
 1. The full SVG image is 240px ⨉ 144px, which corresponds to its 10 ⨉ 6 grid of 24px ⨉ 24px icons:
 
@@ -229,7 +229,7 @@ There's a few things to understand about the code here, so let's take them one b
    <view id="icon" viewBox="0 0 24 24"/>
    ```
 
-1. The CSS code in the SVG expects a single environment variable, `--icon-index`, which determines which icon to display from the grid, from the top left corner, going down row by row. This index is then converted into a row and column offset using some math util functions in CSS:
+1. The CSS code in the SVG expects a single environment variable, `--icon-index`, which determines which icon to display from the grid, from the top left corner, going down row by row. This index is then converted into a row and column offset using some math functions in CSS:
 
    ```css
    :root {
@@ -241,10 +241,10 @@ There's a few things to understand about the code here, so let's take them one b
    }
    ```
 
-1. Then, the `<view id="icon">` element is translated to the correct position within the grid based on the computed row and column:
+1. Then, the `<g id="icons">` element is translated so that the selected icon appears within the view, based on the computed row and column:
 
    ```css
-   #icon {
+   #icons {
      transform: translate(
        calc(var(--column) * -24px),
        calc(var(--row) * -24px)
@@ -252,7 +252,7 @@ There's a few things to understand about the code here, so let's take them one b
    }
    ```
 
-1. And now the trick is to display only that view passing its ID when using the SVG's URL: `/sprite.svg#icon`.
+1. And now the trick is to display only that view by passing its ID when using the SVG's URL: `/sprite.svg#icon`.
 
 1. Finally, you can set the value of the `--icon-index` environment variable to control which icon is displayed:
 
@@ -262,7 +262,7 @@ There's a few things to understand about the code here, so let's take them one b
 
    Which gives us:
 
-   <img alt="Icon 5 from sprite sheet" src="https://microsoftedge.github.io/Demos/css-linked-parameters/sprite-sheet/sprite.svg#icon" style="width: 5rem; height: 5rem; link-parameters: param(--icon-index: 14);">
+   <img alt="Icon 14 from sprite sheet" src="https://microsoftedge.github.io/Demos/css-linked-parameters/sprite-sheet/sprite.svg#icon" style="width: 5rem; height: 5rem; link-parameters: param(--icon-index: 14);">
 
 And just for fun, let's turn the sprite sheet into a slot machine. Registering `--icon-index` as an integer with `@property` lets us animate it through all 54 icons. Each reel uses the same SVG, but with a different color, speed, and starting point. The middle reel runs backwards.
 
@@ -348,7 +348,7 @@ And just for fun, let's turn the sprite sheet into a slot machine. Registering `
 
 Why stop at colors and positions? Link parameters let you pass anything to the CSS inside your SVG. So, here's an idea: a single image for a given weather condition, and a set of parameters to customize it for the forecast.
 
-Here for instance, you get to choose whether it rains or snows, and how hard:
+Here, for instance, you get to choose whether it rains or snows, and how hard:
 
 <style>
   .weather-demo {
@@ -432,9 +432,9 @@ And with this one, you get to decide how cloudy the sky is:
 
 ## Other use cases?
 
-Link parameters are so cool, I can't wait to see what you unlock with this feature. You could make an SVG so customizable that it could literally display anything. Of course, going to far, as with any powerful feature, has its downsides. With SVG, one of them is file size. So, consider the trade-offs carefully when adding a lot of complexity to your SVGs.
+Link parameters are so cool, I can't wait to see what you unlock with this feature. You could make an SVG so customizable that it could literally display anything. Of course, going too far, as with any powerful feature, has its downsides. With SVG, one of them is file size. So, consider the trade-offs carefully when adding a lot of complexity to your SVGs.
 
-That's it for today, here are a few resources that will be helpful to you:
+That's it for today. Here are a few resources that will be helpful to you:
 
 * [Feature description and browser support info](https://web-platform-dx.github.io/web-features-explorer/features/link-parameters/).
 * MDN docs: [link-parameters](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/link-parameters) and [param()](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/param).
