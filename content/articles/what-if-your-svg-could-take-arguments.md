@@ -2,10 +2,10 @@
 layout: article.njk
 title: What if your SVG could take arguments?
 tags: article
-date: 2026-12-04
-excerpt: ""
-thumbnail: "/assets/"
-altText: ""
+date: 2026-12-07
+excerpt: "Your SVG doesn't have to be a black box. CSS link parameters let you pass values into external SVG images. Let's use them for color themes, sprite sheets, and customizable weather icons."
+thumbnail: "/assets/link-params.avif"
+altText: "Collage of the various images shown in the blog post."
 ---
 
 SVG is really cool and can be styled by using CSS. At least, up to a point. When you want to display your SVG by using it as the source of an `<img>` tag, or as the URL of a CSS `background-image` property, your styling options become severely limited. Suddenly, your SVG is a black box, a static image which you can't style anymore.
