@@ -1,5 +1,13 @@
 [
   {
+    "url": "/lab/falling-scroll-progress/",
+    "img": "/assets/falling.avif",
+    "alt": "A tiny stick figure falling into a black hole with a trail of ever smaller letters A above it.",
+    "title": "Falling down the page - A scrolling indicator",
+    "description": "A tiny stick figure falls down the page as you scroll and gets swallowed by a hole. This is an experimental demo that uses SVG, a bunch of CSS math, scroll-driven animations, and the upcoming CSS <code>link-parameters</code> feature. To learn more, read <a href='/articles/2026-12-07-what-if-your-svg-could-take-arguments/'>What if your SVG could take arguments?</a>",
+    "date": "2026-12-08"
+  },
+  {
     "url": "/lab/beatpad/",
     "img": "/assets/beatpad.webp",
     "alt": "screenshot of BeatPad, showing a 4 by 4 grid of colorful buttons",

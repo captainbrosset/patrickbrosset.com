@@ -505,6 +505,18 @@ This landscape is one SVG file with four axes. The arguments are used to change 
   }
 </script>
 
+## A fun scroll progress indicator
+
+I thought, what else can we pass from the CSS on the page down to the embedded SVG? Hover state came to mind, sibling-index, container query sizes, but then I thought: scroll position! CSS knows about your scroll position, that's how scroll-drive animations work.
+
+So, I built a fun scroll progress indicator demo where the further down you scroll, the more the little guy on the side of the page falls towards the black hole:
+
+![A tiny stick figure falling into a black hole with a trail of ever smaller letters A above it.](/assets/falling.avif)
+
+This demo isn't embedded in this page, follow this link to see it in action:
+
+[Falling down the page - A scrolling indicator](/lab/falling-scroll-progress/)
+
 ## Other use cases?
 
 Link parameters are so cool, I can't wait to see what you unlock with this feature. You could make an SVG so customizable that it could literally display anything. Of course, going too far, as with any powerful feature, has its downsides. With SVG, one of them is file size. So, consider the trade-offs carefully when adding a lot of complexity to your SVGs.

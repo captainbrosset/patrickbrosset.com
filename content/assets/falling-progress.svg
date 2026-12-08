@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="900" viewBox="0 0 60 900">
+  <title>Falling stick figure scroll progress</title>
+  <style>
+    <![CDATA[
+    :root {
+      --raw: clamp(0, env(--progress, 0), 1);
+      --p: min(1, calc(var(--raw) / .88));
+      --t: calc(var(--p) * 3000deg);
+      --fast: min(1, calc(var(--p) * 10), max(0, calc((.95 - var(--p)) * 40)));
+      --x: calc(30px + sin(var(--p) * 900deg) * 5px);
+      --y: calc(-20px + var(--p) * 910px);
+    }
+    .trail { transform: translate(var(--x), var(--y)); }
+    .trail line {
+      stroke: #b8b7ac;
+      stroke-width: 1;
+      stroke-linecap: round;
+      opacity: calc(var(--fast) * (.55 + sin(calc(var(--p) * 1700deg + var(--k) * 70deg)) * .35));
+      transform:
+        translateY(calc(sin(calc(var(--p) * 2100deg + var(--k) * 110deg)) * 7px))
+        scaleY(calc(1 + sin(calc(var(--p) * 1500deg + var(--k) * 50deg)) * .6));
+    }
+    .scream text {
+      font: 900 8px Arial, Helvetica, sans-serif;
+      text-anchor: middle;
+      fill: #242820;
+      font-size: calc(8px * pow(.92, var(--k)));
+      opacity: calc(var(--fast) * (1 - var(--k) * .04));
+      transform:
+        translate(calc(-11px + sin(calc(var(--p) * 1900deg + var(--k) * 55deg)) * (1px + var(--k) * .25px)), calc(-14px - var(--k) * 6px))
+        rotate(calc(sin(calc(var(--p) * 1400deg + var(--k) * 80deg)) * 14deg));
+    }
+    /* Eased closing: the scale follows half a cosine, from 1 down to 0. */
+    .hole {
+      --c: clamp(0, calc((var(--raw) - .9) / .09), 1);
+      --e: calc((1 + cos(calc(var(--c) * 180deg))) / 2);
+      transform-origin: 30px 868px;
+      transform: scale(var(--e));
+    }
+    .figure {
+      transform:
+        translate(var(--x), var(--y))
+        rotate(calc(-86deg + sin(var(--p) * 1300deg) * 12deg))
+        scale(calc(.55 - var(--p) * .15));
+    }
+    .stick { stroke: #242820; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+    .head { fill: none; stroke: #242820; stroke-width: 3; }
+    .arm-a { transform: rotate(calc(-120deg + sin(var(--t)) * 28deg)); }
+    .arm-a .low { transform: rotate(calc(-30deg + sin(calc(var(--t) + 70deg)) * 30deg)); }
+    .arm-b { transform: rotate(calc(-62deg + sin(calc(var(--t) + 200deg)) * 28deg)); }
+    .arm-b .low { transform: rotate(calc(-35deg + sin(calc(var(--t) + 260deg)) * 28deg)); }
+    .leg-a { transform: rotate(calc(-28deg + sin(calc(var(--t) + 120deg)) * 24deg)); }
+    .leg-a .low { transform: rotate(calc(40deg + sin(calc(var(--t) + 30deg)) * 26deg)); }
+    .leg-b { transform: rotate(calc(-62deg + sin(calc(var(--t) + 300deg)) * 24deg)); }
+    .leg-b .low { transform: rotate(calc(45deg + sin(calc(var(--t) + 210deg)) * 26deg)); }
+    .torso { transform: rotate(calc(sin(calc(var(--t) * .5)) * 5deg)); }
+  ]]>
+  </style>
+  <clipPath id="above-hole">
+    <rect x="0" y="0" width="60" height="868"/>
+  </clipPath>
+  <g clip-path="url(#above-hole)">
+    <g class="trail">
+      <line style="--k: 1" x1="-24" y1="-38" x2="-24" y2="-62"/>
+      <line style="--k: 3" x1="12" y1="-40" x2="12" y2="-74"/>
+      <line style="--k: 5" x1="26" y1="-34" x2="26" y2="-52"/>
+      <g class="scream">
+        <text style="--k: 0">A</text>
+        <text style="--k: 1">A</text>
+        <text style="--k: 2">A</text>
+        <text style="--k: 3">A</text>
+        <text style="--k: 4">a</text>
+        <text style="--k: 5">a</text>
+        <text style="--k: 6">a</text>
+        <text style="--k: 7">a</text>
+        <text style="--k: 8">a</text>
+        <text style="--k: 9">a</text>
+        <text style="--k: 10">a</text>
+        <text style="--k: 11">a</text>
+        <text style="--k: 12">a</text>
+        <text style="--k: 13">a</text>
+        <text style="--k: 14">a</text>
+        <text style="--k: 15">a</text>
+        <text style="--k: 16">a</text>
+        <text style="--k: 17">a</text>
+        <text style="--k: 18">a</text>
+        <text style="--k: 19">a</text>
+        <text style="--k: 20">a</text>
+        <text style="--k: 21">a</text>
+      </g>
+    </g>
+    <g class="figure">
+      <g transform="translate(0 11)">
+        <g class="torso">
+          <line class="stick" x1="0" y1="-22" x2="0" y2="0"/>
+          <circle class="head" cx="0" cy="-30" r="6"/>
+          <g transform="translate(0 -20)">
+            <g class="arm-a">
+              <line class="stick" x1="0" y1="0" x2="0" y2="13"/>
+              <g transform="translate(0 13)">
+                <g class="low">
+                  <line class="stick" x1="0" y1="0" x2="0" y2="12"/>
+                </g>
+              </g>
+            </g>
+            <g class="arm-b">
+              <line class="stick" x1="0" y1="0" x2="0" y2="13"/>
+              <g transform="translate(0 13)">
+                <g class="low">
+                  <line class="stick" x1="0" y1="0" x2="0" y2="12"/>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g class="leg-a">
+          <line class="stick" x1="0" y1="0" x2="0" y2="14"/>
+          <g transform="translate(0 14)">
+            <g class="low">
+              <line class="stick" x1="0" y1="0" x2="0" y2="14"/>
+            </g>
+          </g>
+        </g>
+        <g class="leg-b">
+          <line class="stick" x1="0" y1="0" x2="0" y2="14"/>
+          <g transform="translate(0 14)">
+            <g class="low">
+              <line class="stick" x1="0" y1="0" x2="0" y2="14"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <ellipse class="hole" cx="30" cy="868" rx="22" ry="6" fill="#000"/>
+</svg>

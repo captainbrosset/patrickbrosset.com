@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Falling down the page - A scrolling indicator</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: clamp(1rem, 4vw, 3rem);
+      margin-inline-start: calc(2rem + (100vh - 2rem) / 15);
+      background: #fbf6ff;
+      color: #242820;
+      font: 1rem/1.7 system-ui, sans-serif;
+    }
+
+    main {
+      max-inline-size: 60rem;
+      margin-inline: auto;
+    }
+
+    h1 {
+      margin-block: 0 .5rem;
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.1;
+    }
+
+    h2 {
+      margin-block: 5rem .5rem;
+    }
+
+    p,
+    ul {
+      margin-block: 0 .75rem;
+      max-inline-size: 65ch;
+    }
+
+    a {
+      color: #315b37;
+    }
+
+    code {
+      font-size: .9em;
+    }
+
+    pre {
+      max-inline-size: 65ch;
+      margin-block: 0 1rem;
+      padding: .75rem 1rem;
+      overflow-x: auto;
+      background: white;
+      font-size: .85rem;
+      line-height: 1.5;
+      border-radius: .25rem;
+    }
+    
+    code {
+      background: white;
+      line-height: 1.5;
+      border-radius: .25rem;
+    }
+
+    .end {
+      block-size: 60vh;
+    }
+
+    .unsupported {
+      margin-block: 0 1.5rem;
+      padding: .75rem 1rem;
+      max-inline-size: 65ch;
+      background: #fff1c2;
+      border-inline-start: .3rem solid #c58b00;
+    }
+
+    @supports (link-parameters: param(--x: 1)) {
+      .unsupported {
+        display: none;
+      }
+    }
+
+    /* 1. Scroll progress, 0 to 1, as a registered number on the root element. */
+    @property --scroll {
+      syntax: "<number>";
+      inherits: true;
+      initial-value: 0;
+    }
+
+    @keyframes scroll-progress {
+      from {
+        --scroll: 0;
+      }
+
+      to {
+        --scroll: 1;
+      }
+    }
+
+    html {
+      animation: scroll-progress linear both;
+      animation-timeline: scroll(root);
+    }
+
+    /* 2. The image gets the number as a link parameter. */
+    .progress {
+      position: fixed;
+      inset-block: 1rem;
+      inset-inline-start: 1rem;
+      block-size: calc(100vh - 2rem);
+      inline-size: auto;
+      aspect-ratio: 60 / 900;
+      link-parameters: param(--progress: var(--scroll));
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <img class="progress" src="/assets/falling-progress.svg" alt="" width="60" height="900">
+
+    <h1>Falling down the page - A scrolling indicator</h1>
+
+    <p>This demo uses CSS link parameters. For background, see <a
+        href="/articles/2026-12-07-what-if-your-svg-could-take-arguments/">What if your SVG could take
+        arguments?</a></p>
+
+    <p>Scroll down. A tiny stick figure falls along the left edge of the page. At the end of the page, it falls into a
+      hole. The animated drawing is in an external SVG file, loaded with <code>&lt;img&gt;</code>.</p>
+
+    <h2>Why use an SVG for this?</h2>
+
+    <p>A plain CSS progress bar can only draw a box. Sure, these days with CSS, you can go pretty far, but the idea with
+      using an SVG
+      file for this was to use the same single animated number to drive a more complex drawing with many moving parts.
+      The drawing lives in its own file and could be updated independently of the rest of the page. The contract between
+      the page and the SVG file simple:
+      the name of the scroll progress parameter, its type, and range.</p>
+
+    <h2>Browser support</h2>
+
+    <p>The SVG on the left should animate as you scroll down the page, at least if you use a browser which supports
+      link parameters. At the moment, this is Chromium 161 or later, with the
+      <code>Experimental web platform features</code> flag enabled</p>
+
+    <p class="unsupported" role="note">
+      <strong>Your browser doesn't support link parameters.</strong>
+    </p>
+
+    <h2>How it works</h2>
+
+    <p>There are three parts that work together: a number from the scroll position, a link parameter that carries the
+      number into the
+      image, and CSS inside the SVG that draws the falling stick figure from that number.</p>
+
+    <h2>1. Get the scroll position as a number</h2>
+
+    <p>The page uses a scroll-driven animation to map your current scroll position to a custom
+      property. The page registers <code>--scroll</code> as a <code>&lt;number&gt;</code> CSS property, and animates it
+      from 0 to 1
+      with the root scroller as timeline:</p>
+
+    <pre>@property --scroll {
+  syntax: "&lt;number&gt;";
+  inherits: true;
+  initial-value: 0;
+}
+
+@keyframes scroll-progress {
+  from { --scroll: 0; }
+  to { --scroll: 1; }
+}
+
+html {
+  animation: scroll-progress linear both;
+  animation-timeline: scroll(root);
+}</pre>
+
+    <p>The <code>@property</code> rule is needed. Without it, the browser treats <code>--scroll</code> as a string and
+      cannot interpolate it. With it, the value moves smoothly between 0 and 1 as you scroll. At the top of the page the
+      value is 0. At the bottom it is 1.</p>
+
+    <h2>2. Send the number to the external SVG image</h2>
+
+    <p>Usually, an external SVG loaded with <code>&lt;img&gt;</code> is isolated from the page and can't see the CSS
+      from the page.
+      The <code>link-parameters</code> property opens a one-way communication channel that allows the page to send CSS
+      values to the SVG. Here, we use <code>param()</code> to send a single value, the scroll position, to the SVG:</p>
+
+    <pre>.progress {
+  link-parameters: param(--progress: var(--scroll));
+}</pre>
+
+    <p>The image receives a new value on every frame of the scroll animation, and its style is recalculated.</p>
+
+    <h2>3. The SVG reads the number with env()</h2>
+
+    <p>Inside the SVG, the parameter is available through the <code>env()</code> function. The stylesheet clamps it and
+      builds all
+      other values from it:</p>
+
+    <pre>:root {
+  --raw: clamp(0, env(--progress, 0), 1);
+  --p: min(1, calc(var(--raw) / .88));
+  --t: calc(var(--p) * 3000deg);
+  --x: calc(30px + sin(var(--p) * 900deg) * 5px);
+  --y: calc(-20px + var(--p) * 910px);
+}</pre>
+
+    <p>The fallback value <code>0</code> keeps the SVG valid when it is opened on its own, with no parameter, keeping
+      the
+      figure at the top.</p>
+
+    <h2>Animating the fall</h2>
+
+    <ul>
+      <li>
+        The figure is translated with <code>translate()</code> along both axes.
+        The y value goes from just above the image to below the hole, by mostly following the scroll progress value.
+        The x value uses <code>sin()</code> to make the figure drift left and right along the fall.
+      </li>
+      <li>
+        The figure is also rotated so the body is almost horizontal with the back
+        facing down and another <code>sin()</code> function is used to make it wobble.</li>
+      <li>
+        The figure is also scaled down a little bit as it falls so it looks like it's getting farther away.</li>
+      <li>For the limbs, each arm and leg has an upper and a lower segment. Each segment is a
+        <code>&lt;g&gt;</code> that rotates with the fall. The lower
+        segment is nested in the upper one, so the knee and elbow bend follow the limb. Each limb has its own phase, so
+        they flail out of sync.
+      </li>
+      <li>
+        Three vertical lines follow the figure, to illustrate the falling motion. They are in a separate group that's
+        translated, but not rotated, so they always stay vertical. Each line has its own <code>translateY()</code>,
+        <code>scaleY()</code> and opacity, driven by <code>sin()</code> with a different frequency and phase. So the
+        lines are never all the same.
+      </li>
+      <li>
+        A column of 22 <code>&lt;text&gt;</code> letters, "AAAAaaaaaaaaaaaaaaaaaa", rises
+        from the head, in the same non-rotated group. Each letter gets an index in a custom property used to shrink the
+        letters with the distance. Each letter also wobbles with its own <code>sin()</code> phase.
+      </li>
+      <li>
+        The hole at the bottom is a black ellipse. The figure is clipped by a
+        <code>clipPath</code> that ends at the middle of the hole. So the figure seems to drop into it.
+      </li>
+      <li>
+        Once the figure is gone, the hole shrinks to nothing. The fall uses only the first
+        88% of the scroll: <code>--p</code> is <code>--raw / .88</code>, capped at 1. The last 10% is for the hole. A
+        value <code>--c</code> goes from 0 to 1 over that range and uses half a cosine wave, so the hole closes with a
+        smooth ease-in-out. It is tied to the scroll, not to time, so scrolling back up reopens it.</li>
+    </ul>
+
+    <div class="end" aria-hidden="true"></div>
+
+    <h2>The end. Scroll back up to save the little guy.</h2>
+  </main>
+</body>
+
+</html>
