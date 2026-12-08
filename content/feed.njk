@@ -78,11 +78,16 @@
   {% elif entry.type === "lab" %}
   {% set lab = entry.item %}
   {% set absoluteEntryUrl %}{{ lab.url | url | absoluteUrl(metadata.url) }}{% endset %}
+  {# Preserve legacy lab IDs independently of the trailing slash in page links. #}
+  {% set entryId = absoluteEntryUrl %}
+  {% if lab.url.startsWith('/lab/') %}
+  {% set entryId = absoluteEntryUrl | replace(r/\/$/, "") %}
+  {% endif %}
   <entry>
     <title>{{ lab.title | escape }}</title>
     <link href="{{ absoluteEntryUrl }}"/>
     <updated>{{ entry.date | dateToRfc3339 }}</updated>
-    <id>{{ absoluteEntryUrl }}</id>
+    <id>{{ entryId }}</id>
     <category term="lab"/>
     <content type="html">
       {% set descriptionHtml %}<p>{{ lab.description | safe }}</p>{% endset %}
