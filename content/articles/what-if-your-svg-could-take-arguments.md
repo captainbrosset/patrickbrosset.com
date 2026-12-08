@@ -36,25 +36,35 @@ The link parameters feature consists of three mechanisms which allow you to pass
 
 1. The [`link-parameters`](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/link-parameters) CSS property, which is the most obvious one.
 
-   From outside of the SVG, you set the `link-parameters` property on the element that references the SVG, for example like this:
+   From outside of the SVG, you apply the `link-parameters` property to the SVG element, for example like this:
 
    ```css
    .my-svg-image {
      link-parameters:
-       param(--icon-index: 1),
-       param(--icon-color: red);
+       param(--color-1: red),
+       param(--color-2: blue);
    }
    ```
 
-   And those parameters, `--icon-index` and `--icon-color`, become CSS environment variables inside of the SVG itself.
+   The parameters, `--color-1` and `--color-2`, become CSS environment variables inside the SVG.
 
 1. There's also the [`param()` modifier](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/param#using_param_with_background-image_property) for the `url()` CSS function.
 
-   The modifier does the same thing as above, but it is useful for when you're loading the SVG resource via a URL in CSS instead, such as:
+   The modifier passes parameters in the same way, but it is useful for when you're loading the SVG resource via a URL in CSS instead, such as:
 
    ```css
    .my-svg-image {
      background-image: url("sprite.svg" param(--icon-color: red));
+   }
+   ```
+
+   One difference with the `link-parameters` property is when using multiple background images. The `param()` url modifier targets only one of the background images. For example:
+
+   ```css
+   .my-element {
+     background-image:
+       url("icon.svg" param(--icon-color: red)),
+       url("other.svg");
    }
    ```
 
@@ -70,13 +80,18 @@ The link parameters feature consists of three mechanisms which allow you to pass
 
 Link parameters are coming to all major browser engines:
 
-* Firefox has [early support](https://bugzilla.mozilla.org/show_bug.cgi?id=2022783) in Nightly.
+* Firefox has [early support](https://bugzilla.mozilla.org/show_bug.cgi?id=2022783) in Nightly. Nightly still uses an older syntax, with a comma instead of a colon: `param(--icon-color, red)`. The examples in this article use the new colon syntax, which Chromium Canary supports.
 * WebKit is [working on it](https://github.com/WebKit/WebKit/pull/82432).
 * For Chromium, my colleague Rahul Singh on the Edge team is [working on it too](https://chromium-review.googlesource.com/c/chromium/src/+/8281546). In fact, you can already use the feature locally for testing:
   1. Open a recent Chromium-based browser.
   1. Go to `about:flags`.
   1. Search for **Experimental Web Platform features**.
   1. Enable it and restart the browser.
+
+Given the above, you might think it's a bit too early to start using link parameters in production, and you're right, but you can still experiment with them and prepare your code for when broader support becomes available. Also, some of the simple cases can already work today with workarounds:
+
+* Check out Kizu's [Passing Data into SVG: Linked Parameters Workaround](https://kizu.dev/svg-linked-parameters-workaround/) article for a way to pass data into SVGs through its dimensions.
+* For plain color changes, a CSS `mask` can work too and is pretty simple.
 
 Now let's review a few use cases.
 
@@ -499,3 +514,6 @@ That's it for today. Here are a few resources that will be helpful to you:
 * [Feature description and browser support info](https://web-platform-dx.github.io/web-features-explorer/features/link-parameters/).
 * MDN docs: [link-parameters](https://developer.mozilla.org/docs/Web/CSS/Reference/Properties/link-parameters) and [param()](https://developer.mozilla.org/docs/Web/CSS/Reference/Values/param).
 * [Specification](https://drafts.csswg.org/css-link-params-1/).
+* [Passing Data into SVG: Linked Parameters Workaround](https://kizu.dev/svg-linked-parameters-workaround/), by Roman Komarov (kizu), about techniques that work today.
+
+Thanks to Roman Komarov for [his feedback](https://front-end.social/@kizu/117750192579544030) on this article.
