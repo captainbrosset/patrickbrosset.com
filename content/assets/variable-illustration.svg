@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 640 400">
+  <title>A landscape that takes density, shape, mood, and detail as arguments</title>
+  <style>
+    :root {
+      --density: clamp(0, env(--density, 8), 14);
+      --shape: clamp(0, env(--shape, 0.5), 1);
+      --mood: clamp(0, env(--mood, 0.1), 1);
+      --detail: clamp(0, env(--detail, 0.5), 1);
+      --light: calc(1 - var(--mood) * 0.8);
+      --day-to-dusk: clamp(0, var(--mood) * 2, 1);
+      --dusk-to-night: clamp(0, var(--mood) * 2 - 1, 1);
+      --sky-top: color-mix(in oklab, color-mix(in oklab, #5db7f0 calc((1 - var(--day-to-dusk)) * 100%), #5a4a8a) calc((1 - var(--dusk-to-night)) * 100%), #0b1230);
+      --sky-bottom: color-mix(in oklab, color-mix(in oklab, #d6f0fc calc((1 - var(--day-to-dusk)) * 100%), #ffa86a) calc((1 - var(--dusk-to-night)) * 100%), #1d2c5c);
+    }
+    .sky-top { stop-color: var(--sky-top); }
+    .sky-bottom { stop-color: var(--sky-bottom); }
+
+    .star {
+      fill: #fff;
+      opacity: calc(clamp(0, (var(--mood) - 0.55) * 4, 1) * clamp(0, 4 + var(--detail) * 16 - var(--i), 1));
+    }
+    .sun { transform: translate(470px, calc((70 + 230 * pow(clamp(0, var(--mood) / 0.55, 1), 2)) * 1px)); }
+    .sun .glow { fill: color-mix(in oklab, #ffe27a calc((1 - var(--day-to-dusk)) * 100%), #ff7a3c); opacity: 0.3; }
+    .sun .core { fill: color-mix(in oklab, #ffe27a calc((1 - var(--day-to-dusk)) * 100%), #ff7a3c); }
+    .moon { transform: translate(170px, calc((300 - 230 * clamp(0, (var(--mood) - 0.45) / 0.45, 1)) * 1px)); }
+    .moon .disc { fill: #f3f1e0; }
+    .moon .crater { fill: #cfcbb5; opacity: clamp(0, (var(--detail) - 0.2) * 4, 1); }
+
+    .angular { opacity: calc(1 - var(--shape)); }
+    .soft { opacity: var(--shape); }
+    .far { fill: color-mix(in oklab, #9cc7a6 calc(var(--light) * 100%), #1d2c3f); }
+    .mid { fill: color-mix(in oklab, #6fae7a calc(var(--light) * 100%), #162636); }
+    .ground { fill: color-mix(in oklab, #4d9a5c calc(var(--light) * 100%), #0f1d27); }
+
+    .tuft {
+      stroke: color-mix(in oklab, #2f7a43 calc(var(--light) * 100%), #0a1912);
+      stroke-width: 1.6;
+      stroke-linecap: round;
+      opacity: clamp(0, (var(--detail) - var(--t)) * 6, 1);
+    }
+
+    .tree {
+      --grow: clamp(0, var(--density) - var(--i), 1);
+      transform: translate(calc(var(--x) * 1px), calc(var(--y) * 1px)) scale(calc(var(--s) * var(--grow)));
+    }
+    .trunk { fill: color-mix(in oklab, #7a5230 calc(var(--light) * 100%), #1a1410); }
+    .crown { transform: translateY(-46px) scale(calc(0.72 + 0.32 * var(--shape)), calc(1.5 - 0.55 * var(--shape))); }
+    .square {
+      --leaf: color-mix(in oklab, #3f9a58 calc((1 - var(--v)) * 100%), #7fb83f);
+      fill: color-mix(in oklab, var(--leaf) calc(var(--light) * 100%), #10261f);
+      stroke: rgb(0 0 0 / 0.4);
+      stroke-width: calc(var(--detail) * 1.6px);
+      stroke-linejoin: round;
+      rx: calc(var(--shape) * 18px);
+      ry: calc(var(--shape) * 18px);
+      transform-box: fill-box;
+      transform-origin: center;
+      transform: rotate(45deg);
+    }
+    .highlight {
+      fill: rgb(255 255 255 / 0.22);
+      stroke: none;
+      opacity: clamp(0, (var(--detail) - 0.4) * 3, 1);
+      transform: translate(-5px, -6px) scale(0.45) rotate(45deg);
+    }
+
+    .cottage { transform: translate(150px, 336px); }
+    .wall { fill: color-mix(in oklab, #e8d5b0 calc(var(--light) * 100%), #3a3550); }
+    .roof { fill: color-mix(in oklab, #b0583f calc(var(--light) * 100%), #3b2630); }
+    .details { opacity: clamp(0, (var(--detail) - 0.15) * 6, 1); }
+    .door { fill: color-mix(in oklab, #6b4228 calc(var(--light) * 100%), #1a1410); }
+    .window { fill: color-mix(in oklab, #7fb9d9 calc(var(--light) * 100%), #1d2c3f); }
+    .lit { fill: #ffd166; opacity: clamp(0, (var(--mood) - 0.4) * 3, 1); }
+    .smoke { fill: #fff; opacity: calc(clamp(0, (var(--detail) - 0.7) * 5, 1) * 0.45 * var(--light)); }
+  </style>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop class="sky-top" offset="0"/>
+      <stop class="sky-bottom" offset="1"/>
+    </linearGradient>
+    <path id="tuft" d="M0 0L-3 -8M0 0V-10M0 0L3 -8" fill="none"/>
+    <g id="tree-shape">
+      <rect class="trunk" x="-3" y="-30" width="6" height="30"/>
+      <g class="crown">
+        <rect class="square" x="-18" y="-18" width="36" height="36"/>
+        <rect class="square highlight" x="-18" y="-18" width="36" height="36"/>
+      </g>
+    </g>
+  </defs>
+
+  <rect width="640" height="400" fill="url(#sky)"/>
+
+  <circle class="star" cx="40" cy="40" r="1.4" style="--i: 0"/>
+  <circle class="star" cx="95" cy="110" r="1.2" style="--i: 1"/>
+  <circle class="star" cx="130" cy="30" r="1.6" style="--i: 2"/>
+  <circle class="star" cx="230" cy="70" r="1.3" style="--i: 3"/>
+  <circle class="star" cx="285" cy="25" r="1.5" style="--i: 4"/>
+  <circle class="star" cx="320" cy="120" r="1.2" style="--i: 5"/>
+  <circle class="star" cx="365" cy="55" r="1.7" style="--i: 6"/>
+  <circle class="star" cx="415" cy="25" r="1.3" style="--i: 7"/>
+  <circle class="star" cx="450" cy="105" r="1.2" style="--i: 8"/>
+  <circle class="star" cx="520" cy="45" r="1.5" style="--i: 9"/>
+  <circle class="star" cx="575" cy="95" r="1.3" style="--i: 10"/>
+  <circle class="star" cx="610" cy="30" r="1.6" style="--i: 11"/>
+  <circle class="star" cx="20" cy="150" r="1.2" style="--i: 12"/>
+  <circle class="star" cx="195" cy="150" r="1.3" style="--i: 13"/>
+  <circle class="star" cx="270" cy="150" r="1.2" style="--i: 14"/>
+  <circle class="star" cx="395" cy="145" r="1.4" style="--i: 15"/>
+  <circle class="star" cx="500" cy="140" r="1.2" style="--i: 16"/>
+  <circle class="star" cx="590" cy="150" r="1.3" style="--i: 17"/>
+  <circle class="star" cx="65" cy="75" r="1.2" style="--i: 18"/>
+  <circle class="star" cx="345" cy="85" r="1.1" style="--i: 19"/>
+
+  <g class="sun">
+    <circle class="glow" r="44"/>
+    <circle class="core" r="22"/>
+  </g>
+  <g class="moon">
+    <circle class="disc" r="18"/>
+    <circle class="crater" cx="-6" cy="-4" r="4"/>
+    <circle class="crater" cx="6" cy="6" r="3"/>
+    <circle class="crater" cx="5" cy="-8" r="2"/>
+  </g>
+
+  <path class="far" d="M0 262H640V400H0Z"/>
+  <path class="far angular" d="M0 260L70 190L120 235L200 150L280 245L350 200L430 255L520 170L600 230L640 205V400H0Z"/>
+  <path class="far soft" d="M0 250C80 200 160 210 240 245S400 215 480 235S600 205 640 230V400H0Z"/>
+
+  <path class="mid" d="M0 300H640V400H0Z"/>
+  <path class="mid angular" d="M0 300L90 262L170 296L260 258L350 300L450 268L540 300L640 270V400H0Z"/>
+  <path class="mid soft" d="M0 292C100 262 200 268 300 292S500 270 640 285V400H0Z"/>
+
+  <path class="ground" d="M0 318C120 300 240 306 340 316S520 300 640 312V400H0Z"/>
+
+  <use class="tuft" href="#tuft" x="40" y="330" style="--t: 0.25"/>
+  <use class="tuft" href="#tuft" x="190" y="326" style="--t: 0.45"/>
+  <use class="tuft" href="#tuft" x="270" y="345" style="--t: 0.3"/>
+  <use class="tuft" href="#tuft" x="370" y="335" style="--t: 0.6"/>
+  <use class="tuft" href="#tuft" x="455" y="350" style="--t: 0.35"/>
+  <use class="tuft" href="#tuft" x="580" y="332" style="--t: 0.5"/>
+  <use class="tuft" href="#tuft" x="130" y="368" style="--t: 0.7"/>
+  <use class="tuft" href="#tuft" x="250" y="385" style="--t: 0.4"/>
+  <use class="tuft" href="#tuft" x="400" y="382" style="--t: 0.8"/>
+  <use class="tuft" href="#tuft" x="600" y="375" style="--t: 0.55"/>
+
+  <use class="tree" href="#tree-shape" style="--x: 60; --y: 318; --s: 0.7; --i: 5; --v: 0.2"/>
+  <use class="tree" href="#tree-shape" style="--x: 250; --y: 312; --s: 0.6; --i: 9; --v: 0.7"/>
+  <use class="tree" href="#tree-shape" style="--x: 380; --y: 316; --s: 0.65; --i: 2; --v: 0.4"/>
+  <use class="tree" href="#tree-shape" style="--x: 560; --y: 320; --s: 0.7; --i: 11; --v: 0.1"/>
+  <use class="tree" href="#tree-shape" style="--x: 20; --y: 335; --s: 0.9; --i: 7; --v: 0.6"/>
+  <use class="tree" href="#tree-shape" style="--x: 300; --y: 330; --s: 0.85; --i: 0; --v: 0.3"/>
+  <use class="tree" href="#tree-shape" style="--x: 470; --y: 332; --s: 0.9; --i: 13; --v: 0.8"/>
+
+  <g class="cottage">
+    <circle class="smoke" cx="18" cy="-66" r="5"/>
+    <circle class="smoke" cx="22" cy="-78" r="7"/>
+    <circle class="smoke" cx="28" cy="-92" r="9"/>
+    <rect class="roof details" x="12" y="-54" width="9" height="16"/>
+    <rect class="wall" x="-25" y="-30" width="50" height="30"/>
+    <polygon class="roof" points="-31,-30 0,-56 31,-30"/>
+    <g class="details">
+      <rect class="door" x="-5" y="-17" width="10" height="17"/>
+      <rect class="window" x="-21" y="-25" width="10" height="9"/>
+      <rect class="window" x="11" y="-25" width="10" height="9"/>
+      <rect class="lit" x="-21" y="-25" width="10" height="9"/>
+      <rect class="lit" x="11" y="-25" width="10" height="9"/>
+    </g>
+  </g>
+
+  <use class="tree" href="#tree-shape" style="--x: 610; --y: 340; --s: 1; --i: 4; --v: 0.5"/>
+  <use class="tree" href="#tree-shape" style="--x: 100; --y: 350; --s: 1.1; --i: 10; --v: 0.3"/>
+  <use class="tree" href="#tree-shape" style="--x: 210; --y: 345; --s: 1; --i: 3; --v: 0.9"/>
+  <use class="tree" href="#tree-shape" style="--x: 420; --y: 352; --s: 1.15; --i: 8; --v: 0.2"/>
+  <use class="tree" href="#tree-shape" style="--x: 520; --y: 362; --s: 1.2; --i: 1; --v: 0.6"/>
+  <use class="tree" href="#tree-shape" style="--x: 330; --y: 372; --s: 1.3; --i: 12; --v: 0.4"/>
+  <use class="tree" href="#tree-shape" style="--x: 40; --y: 372; --s: 1.3; --i: 6; --v: 0.7"/>
+</svg>

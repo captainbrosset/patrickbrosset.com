@@ -430,6 +430,66 @@ And with this one, you get to decide how cloudy the sky is:
   }
 </script>
 
+## A variable illustration
+
+Variable fonts let you customize weight, width, and other attributes with a single font file. Link parameters makes this possible for images too.
+
+This landscape is one SVG file with four axes. The arguments are used to change things like how many trees grow, what shape they have, what time of day it is, and how much detail you get:
+
+<style>
+  .landscape-demo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    align-items: start;
+    gap: 1rem;
+  }
+  .landscape-demo img {
+    inline-size: 100%;
+    block-size: auto;
+    aspect-ratio: 8 / 5;
+  }
+  .landscape-controls {
+    display: grid;
+    gap: .75rem;
+    min-inline-size: 0;
+  }
+  .landscape-controls label {
+    display: grid;
+    gap: .25rem;
+  }
+  .landscape-controls input {
+    inline-size: 100%;
+    min-inline-size: 0;
+    box-sizing: border-box;
+    margin: 0;
+  }
+</style>
+<div class="landscape-demo">
+  <img src="/assets/variable-illustration.svg" alt="A landscape with a cottage, trees, hills and mountains, shaped by the selected density, shape, mood and detail" width="480" height="300" style="--density: 8; --shape: .5; --mood: .1; --detail: .5; link-parameters: param(--density: var(--density)), param(--shape: var(--shape)), param(--mood: var(--mood)), param(--detail: var(--detail));">
+  <div class="landscape-controls">
+    <label for="landscape-density">Density (number of trees):
+      <input id="landscape-density" type="range" min="0" max="14" step=".1" value="8" data-param="--density">
+    </label>
+    <label for="landscape-shape">Shape (sharp to soft):
+      <input id="landscape-shape" type="range" min="0" max="1" step=".01" value=".5" data-param="--shape">
+    </label>
+    <label for="landscape-mood">Mood (day to night):
+      <input id="landscape-mood" type="range" min="0" max="1" step=".01" value=".1" data-param="--mood">
+    </label>
+    <label for="landscape-detail">Detail (flat to rich):
+      <input id="landscape-detail" type="range" min="0" max="1" step=".01" value=".5" data-param="--detail">
+    </label>
+  </div>
+</div>
+<script>
+  for (const demo of document.querySelectorAll(".landscape-demo")) {
+    const image = demo.querySelector("img");
+    for (const control of demo.querySelectorAll("[data-param]")) {
+      control.addEventListener("input", () => image.style.setProperty(control.dataset.param, control.value));
+    }
+  }
+</script>
+
 ## Other use cases?
 
 Link parameters are so cool, I can't wait to see what you unlock with this feature. You could make an SVG so customizable that it could literally display anything. Of course, going too far, as with any powerful feature, has its downsides. With SVG, one of them is file size. So, consider the trade-offs carefully when adding a lot of complexity to your SVGs.
