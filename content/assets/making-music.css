@@ -1,3 +1,9 @@
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}
+
 /* Theme: shared colors, fonts, sizes, and spacing. Selector: :root */
 
 :root {
