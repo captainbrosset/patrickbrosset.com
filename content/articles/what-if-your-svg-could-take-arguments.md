@@ -80,7 +80,7 @@ The link parameters feature consists of three mechanisms which allow you to pass
 
 Link parameters are coming to all major browser engines:
 
-* Firefox has [early support](https://bugzilla.mozilla.org/show_bug.cgi?id=2022783) in Nightly. Nightly still uses an older syntax, with a comma instead of a colon: `param(--icon-color, red)`. The examples in this article use the new colon syntax, which Chromium Canary supports.
+* Firefox has [early support](https://bugzilla.mozilla.org/show_bug.cgi?id=2022783) in Nightly.
 * WebKit is [working on it](https://github.com/WebKit/WebKit/pull/82432).
 * For Chromium, my colleague Rahul Singh on the Edge team is [working on it too](https://chromium-review.googlesource.com/c/chromium/src/+/8281546). In fact, you can already use the feature locally for testing:
   1. Open a recent Chromium-based browser.
