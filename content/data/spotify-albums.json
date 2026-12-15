@@ -1,7 +1,340 @@
 {
-  "created_at": "2026-12-08T00:55:04.139Z",
+  "created_at": "2026-12-15T09:01:49.781Z",
   "total_albums": 696,
   "albums": [
+    {
+      "added_at": "2015-10-22T09:24:21Z",
+      "album": {
+        "id": "3U30u1gMs6hD2Yxv1dWwK3",
+        "name": "Léviathan",
+        "artists": [
+          {
+            "id": "5PyU5aVBI66v0pkCIvEJfu",
+            "name": "Flavien Berger"
+          }
+        ],
+        "release_date": "2015-04-20",
+        "total_tracks": 10,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/3U30u1gMs6hD2Yxv1dWwK3"
+        },
+        "href": "https://api.spotify.com/v1/albums/3U30u1gMs6hD2Yxv1dWwK3?locale=*",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b273e774854438cfd3d99383e1e8",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e02e774854438cfd3d99383e1e8",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00004851e774854438cfd3d99383e1e8",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "uri": "spotify:album:3U30u1gMs6hD2Yxv1dWwK3"
+      }
+    },
+    {
+      "added_at": "2015-06-09T13:17:20Z",
+      "album": {
+        "id": "0AVPusXNzK1jWwefBiPJ5I",
+        "name": "In Colour",
+        "artists": [
+          {
+            "id": "7A0awCXkE1FtSU8B0qwOJQ",
+            "name": "Jamie xx"
+          }
+        ],
+        "release_date": "2015-06-01",
+        "total_tracks": 11,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/0AVPusXNzK1jWwefBiPJ5I"
+        },
+        "href": "https://api.spotify.com/v1/albums/0AVPusXNzK1jWwefBiPJ5I?locale=*",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b2733ec7a537e47e2c46d154192e",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e023ec7a537e47e2c46d154192e",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d000048513ec7a537e47e2c46d154192e",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "uri": "spotify:album:0AVPusXNzK1jWwefBiPJ5I"
+      }
+    },
+    {
+      "added_at": "2020-01-14T08:11:30Z",
+      "album": {
+        "id": "3Bu1wZBFviS2NQvtUsuEf2",
+        "name": "Sur le thème des grandes découvertes",
+        "artists": [
+          {
+            "id": "53zPVFS5lrh8IAwsr7JdL1",
+            "name": "Salut C'est Cool"
+          }
+        ],
+        "release_date": "2015-06-22",
+        "total_tracks": 25,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/3Bu1wZBFviS2NQvtUsuEf2"
+        },
+        "href": "https://api.spotify.com/v1/albums/3Bu1wZBFviS2NQvtUsuEf2?locale=*",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b273d17e32344f48ecd46b0a4c60",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e02d17e32344f48ecd46b0a4c60",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00004851d17e32344f48ecd46b0a4c60",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "uri": "spotify:album:3Bu1wZBFviS2NQvtUsuEf2"
+      }
+    },
+    {
+      "added_at": "2026-06-13T16:12:17Z",
+      "album": {
+        "id": "3DwFd9rWKeSNKhYeBgRfbD",
+        "name": "Vivant",
+        "artists": [
+          {
+            "id": "5STTEE3TlZg9gb3xNC4RHF",
+            "name": "Malik Djoudi"
+          }
+        ],
+        "release_date": "2024-09-13",
+        "total_tracks": 11,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/3DwFd9rWKeSNKhYeBgRfbD"
+        },
+        "href": "https://api.spotify.com/v1/albums/3DwFd9rWKeSNKhYeBgRfbD?locale=*",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b2734ad106df2512d19fe088ad1f",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e024ad106df2512d19fe088ad1f",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d000048514ad106df2512d19fe088ad1f",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "uri": "spotify:album:3DwFd9rWKeSNKhYeBgRfbD"
+      }
+    },
+    {
+      "added_at": "2015-08-12T08:53:05Z",
+      "album": {
+        "id": "5Ukc6kTFxraBCMGY686oZs",
+        "name": "Sho-Bro",
+        "artists": [
+          {
+            "id": "6vgw0jwJkUnW2NR1rzsQU3",
+            "name": "Chinese Man"
+          }
+        ],
+        "release_date": "2015-03-30",
+        "total_tracks": 7,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/5Ukc6kTFxraBCMGY686oZs"
+        },
+        "href": "https://api.spotify.com/v1/albums/5Ukc6kTFxraBCMGY686oZs?locale=*",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b27392a0d245d894511433b43e21",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e0292a0d245d894511433b43e21",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000485192a0d245d894511433b43e21",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "uri": "spotify:album:5Ukc6kTFxraBCMGY686oZs"
+      }
+    },
+    {
+      "added_at": "2024-04-29T14:05:32Z",
+      "album": {
+        "id": "5SqZ5yS7uG7e7lqZHIMLXs",
+        "name": "Let the monster fall",
+        "artists": [
+          {
+            "id": "1tMIosPVEqpXGdD8JW1tIe",
+            "name": "Thomas de Pourquery"
+          }
+        ],
+        "release_date": "2024-03-29",
+        "total_tracks": 14,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/5SqZ5yS7uG7e7lqZHIMLXs"
+        },
+        "href": "https://api.spotify.com/v1/albums/5SqZ5yS7uG7e7lqZHIMLXs?locale=*",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b273d0308400c0327027bc8a1961",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e02d0308400c0327027bc8a1961",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00004851d0308400c0327027bc8a1961",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "uri": "spotify:album:5SqZ5yS7uG7e7lqZHIMLXs"
+      }
+    },
+    {
+      "added_at": "2016-02-03T22:51:27Z",
+      "album": {
+        "id": "6KHhT15M6l7cgaPZamEpM3",
+        "name": "Ritual Spirit",
+        "artists": [
+          {
+            "id": "6FXMGgJwohJLUSr5nVlf9X",
+            "name": "Massive Attack"
+          }
+        ],
+        "release_date": "2016-01-28",
+        "total_tracks": 4,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/6KHhT15M6l7cgaPZamEpM3"
+        },
+        "href": "https://api.spotify.com/v1/albums/6KHhT15M6l7cgaPZamEpM3?locale=*",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b2737b228c3bc7a8cc5621445b86",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e027b228c3bc7a8cc5621445b86",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d000048517b228c3bc7a8cc5621445b86",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "uri": "spotify:album:6KHhT15M6l7cgaPZamEpM3"
+      }
+    },
+    {
+      "added_at": "2016-02-24T08:25:59Z",
+      "album": {
+        "id": "6JLS96rMyyFzQTlpNuRV51",
+        "name": "All I Need",
+        "artists": [
+          {
+            "id": "2OIJq28O1lXrZ2x3NGSk8P",
+            "name": "Pablo Nouvelle"
+          }
+        ],
+        "release_date": "2016-01-29",
+        "total_tracks": 15,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/6JLS96rMyyFzQTlpNuRV51"
+        },
+        "href": "https://api.spotify.com/v1/albums/6JLS96rMyyFzQTlpNuRV51?locale=*",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b273b11b6e10126b848de6fac1b7",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e02b11b6e10126b848de6fac1b7",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00004851b11b6e10126b848de6fac1b7",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "uri": "spotify:album:6JLS96rMyyFzQTlpNuRV51"
+      }
+    },
+    {
+      "added_at": "2021-03-02T10:58:25Z",
+      "album": {
+        "id": "4cIzIfoAhFQTZcpQO0S4NE",
+        "name": "Polaar",
+        "artists": [
+          {
+            "id": "0PyyoamnJX4tdrSf8r6dij",
+            "name": "Maud Geffray"
+          }
+        ],
+        "release_date": "2017-05-12",
+        "total_tracks": 12,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/4cIzIfoAhFQTZcpQO0S4NE"
+        },
+        "href": "https://api.spotify.com/v1/albums/4cIzIfoAhFQTZcpQO0S4NE?locale=*",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b273497b58922feafc6df0b7a9be",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e02497b58922feafc6df0b7a9be",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00004851497b58922feafc6df0b7a9be",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "uri": "spotify:album:4cIzIfoAhFQTZcpQO0S4NE"
+      }
+    },
     {
       "added_at": "2014-04-23T15:43:58Z",
       "album": {
@@ -1261,43 +1594,6 @@
       }
     },
     {
-      "added_at": "2015-10-15T13:38:03Z",
-      "album": {
-        "id": "5nNp0110T3Fuhqov7PtHZl",
-        "name": "We Cut the Night",
-        "artists": [
-          {
-            "id": "6q8cNe6Wif1WvM97vcFD8O",
-            "name": "AaRON"
-          }
-        ],
-        "release_date": "2015-09-18",
-        "total_tracks": 10,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/5nNp0110T3Fuhqov7PtHZl"
-        },
-        "href": "https://api.spotify.com/v1/albums/5nNp0110T3Fuhqov7PtHZl?locale=*",
-        "images": [
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000b273737c2047733a29a6a66372c4",
-            "height": 640,
-            "width": 640
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00001e02737c2047733a29a6a66372c4",
-            "height": 300,
-            "width": 300
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00004851737c2047733a29a6a66372c4",
-            "height": 64,
-            "width": 64
-          }
-        ],
-        "uri": "spotify:album:5nNp0110T3Fuhqov7PtHZl"
-      }
-    },
-    {
       "added_at": "2026-08-05T17:51:27Z",
       "album": {
         "id": "6OShd9VBdwtQ7x9TPDltKW",
@@ -1369,43 +1665,6 @@
           }
         ],
         "uri": "spotify:album:6iGX2bbzKEocRY0HzdQ9zX"
-      }
-    },
-    {
-      "added_at": "2026-06-13T16:12:17Z",
-      "album": {
-        "id": "3DwFd9rWKeSNKhYeBgRfbD",
-        "name": "Vivant",
-        "artists": [
-          {
-            "id": "5STTEE3TlZg9gb3xNC4RHF",
-            "name": "Malik Djoudi"
-          }
-        ],
-        "release_date": "2024-09-13",
-        "total_tracks": 11,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/3DwFd9rWKeSNKhYeBgRfbD"
-        },
-        "href": "https://api.spotify.com/v1/albums/3DwFd9rWKeSNKhYeBgRfbD?locale=*",
-        "images": [
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000b2734ad106df2512d19fe088ad1f",
-            "height": 640,
-            "width": 640
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00001e024ad106df2512d19fe088ad1f",
-            "height": 300,
-            "width": 300
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d000048514ad106df2512d19fe088ad1f",
-            "height": 64,
-            "width": 64
-          }
-        ],
-        "uri": "spotify:album:3DwFd9rWKeSNKhYeBgRfbD"
       }
     },
     {
@@ -2746,43 +3005,6 @@
           }
         ],
         "uri": "spotify:album:13xlpKbai3GGoMSr75lOeX"
-      }
-    },
-    {
-      "added_at": "2024-04-29T14:05:32Z",
-      "album": {
-        "id": "5SqZ5yS7uG7e7lqZHIMLXs",
-        "name": "Let the monster fall",
-        "artists": [
-          {
-            "id": "1tMIosPVEqpXGdD8JW1tIe",
-            "name": "Thomas de Pourquery"
-          }
-        ],
-        "release_date": "2024-03-29",
-        "total_tracks": 14,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/5SqZ5yS7uG7e7lqZHIMLXs"
-        },
-        "href": "https://api.spotify.com/v1/albums/5SqZ5yS7uG7e7lqZHIMLXs?locale=*",
-        "images": [
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000b273d0308400c0327027bc8a1961",
-            "height": 640,
-            "width": 640
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00001e02d0308400c0327027bc8a1961",
-            "height": 300,
-            "width": 300
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00004851d0308400c0327027bc8a1961",
-            "height": 64,
-            "width": 64
-          }
-        ],
-        "uri": "spotify:album:5SqZ5yS7uG7e7lqZHIMLXs"
       }
     },
     {
@@ -5667,43 +5889,6 @@
       }
     },
     {
-      "added_at": "2021-03-02T10:58:25Z",
-      "album": {
-        "id": "4cIzIfoAhFQTZcpQO0S4NE",
-        "name": "Polaar",
-        "artists": [
-          {
-            "id": "0PyyoamnJX4tdrSf8r6dij",
-            "name": "Maud Geffray"
-          }
-        ],
-        "release_date": "2017-05-12",
-        "total_tracks": 12,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/4cIzIfoAhFQTZcpQO0S4NE"
-        },
-        "href": "https://api.spotify.com/v1/albums/4cIzIfoAhFQTZcpQO0S4NE?locale=*",
-        "images": [
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000b273497b58922feafc6df0b7a9be",
-            "height": 640,
-            "width": 640
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00001e02497b58922feafc6df0b7a9be",
-            "height": 300,
-            "width": 300
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00004851497b58922feafc6df0b7a9be",
-            "height": 64,
-            "width": 64
-          }
-        ],
-        "uri": "spotify:album:4cIzIfoAhFQTZcpQO0S4NE"
-      }
-    },
-    {
       "added_at": "2021-02-26T13:15:20Z",
       "album": {
         "id": "61GRfl8jI5rOy9kEnq1eOi",
@@ -7411,43 +7596,6 @@
           }
         ],
         "uri": "spotify:album:0NwGavL3XaZCQFCHvEjfa1"
-      }
-    },
-    {
-      "added_at": "2020-01-14T08:11:30Z",
-      "album": {
-        "id": "3Bu1wZBFviS2NQvtUsuEf2",
-        "name": "Sur le thème des grandes découvertes",
-        "artists": [
-          {
-            "id": "53zPVFS5lrh8IAwsr7JdL1",
-            "name": "Salut C'est Cool"
-          }
-        ],
-        "release_date": "2015-06-22",
-        "total_tracks": 25,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/3Bu1wZBFviS2NQvtUsuEf2"
-        },
-        "href": "https://api.spotify.com/v1/albums/3Bu1wZBFviS2NQvtUsuEf2?locale=*",
-        "images": [
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000b273d17e32344f48ecd46b0a4c60",
-            "height": 640,
-            "width": 640
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00001e02d17e32344f48ecd46b0a4c60",
-            "height": 300,
-            "width": 300
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00004851d17e32344f48ecd46b0a4c60",
-            "height": 64,
-            "width": 64
-          }
-        ],
-        "uri": "spotify:album:3Bu1wZBFviS2NQvtUsuEf2"
       }
     },
     {
@@ -14928,43 +15076,6 @@
       }
     },
     {
-      "added_at": "2016-02-24T08:25:59Z",
-      "album": {
-        "id": "6JLS96rMyyFzQTlpNuRV51",
-        "name": "All I Need",
-        "artists": [
-          {
-            "id": "2OIJq28O1lXrZ2x3NGSk8P",
-            "name": "Pablo Nouvelle"
-          }
-        ],
-        "release_date": "2016-01-29",
-        "total_tracks": 15,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/6JLS96rMyyFzQTlpNuRV51"
-        },
-        "href": "https://api.spotify.com/v1/albums/6JLS96rMyyFzQTlpNuRV51?locale=*",
-        "images": [
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000b273b11b6e10126b848de6fac1b7",
-            "height": 640,
-            "width": 640
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00001e02b11b6e10126b848de6fac1b7",
-            "height": 300,
-            "width": 300
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00004851b11b6e10126b848de6fac1b7",
-            "height": 64,
-            "width": 64
-          }
-        ],
-        "uri": "spotify:album:6JLS96rMyyFzQTlpNuRV51"
-      }
-    },
-    {
       "added_at": "2016-02-22T06:47:25Z",
       "album": {
         "id": "37lWyRxkf3wQHCOlXM5WfX",
@@ -15036,43 +15147,6 @@
           }
         ],
         "uri": "spotify:album:36E5LAM5D3AKnVx8s5dyc6"
-      }
-    },
-    {
-      "added_at": "2016-02-03T22:51:27Z",
-      "album": {
-        "id": "6KHhT15M6l7cgaPZamEpM3",
-        "name": "Ritual Spirit",
-        "artists": [
-          {
-            "id": "6FXMGgJwohJLUSr5nVlf9X",
-            "name": "Massive Attack"
-          }
-        ],
-        "release_date": "2016-01-28",
-        "total_tracks": 4,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/6KHhT15M6l7cgaPZamEpM3"
-        },
-        "href": "https://api.spotify.com/v1/albums/6KHhT15M6l7cgaPZamEpM3?locale=*",
-        "images": [
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000b2737b228c3bc7a8cc5621445b86",
-            "height": 640,
-            "width": 640
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00001e027b228c3bc7a8cc5621445b86",
-            "height": 300,
-            "width": 300
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d000048517b228c3bc7a8cc5621445b86",
-            "height": 64,
-            "width": 64
-          }
-        ],
-        "uri": "spotify:album:6KHhT15M6l7cgaPZamEpM3"
       }
     },
     {
@@ -15779,43 +15853,6 @@
       }
     },
     {
-      "added_at": "2015-10-22T09:24:21Z",
-      "album": {
-        "id": "3U30u1gMs6hD2Yxv1dWwK3",
-        "name": "Léviathan",
-        "artists": [
-          {
-            "id": "5PyU5aVBI66v0pkCIvEJfu",
-            "name": "Flavien Berger"
-          }
-        ],
-        "release_date": "2015-04-20",
-        "total_tracks": 10,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/3U30u1gMs6hD2Yxv1dWwK3"
-        },
-        "href": "https://api.spotify.com/v1/albums/3U30u1gMs6hD2Yxv1dWwK3?locale=*",
-        "images": [
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000b273e774854438cfd3d99383e1e8",
-            "height": 640,
-            "width": 640
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00001e02e774854438cfd3d99383e1e8",
-            "height": 300,
-            "width": 300
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00004851e774854438cfd3d99383e1e8",
-            "height": 64,
-            "width": 64
-          }
-        ],
-        "uri": "spotify:album:3U30u1gMs6hD2Yxv1dWwK3"
-      }
-    },
-    {
       "added_at": "2015-10-20T11:18:42Z",
       "album": {
         "id": "28P371CVrGjwVSkgSRMdtZ",
@@ -15924,6 +15961,43 @@
           }
         ],
         "uri": "spotify:album:61Sa2jjcxXED3u0JVAjCkS"
+      }
+    },
+    {
+      "added_at": "2015-10-15T13:38:03Z",
+      "album": {
+        "id": "5nNp0110T3Fuhqov7PtHZl",
+        "name": "We Cut the Night",
+        "artists": [
+          {
+            "id": "6q8cNe6Wif1WvM97vcFD8O",
+            "name": "AaRON"
+          }
+        ],
+        "release_date": "2015-09-18",
+        "total_tracks": 10,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/5nNp0110T3Fuhqov7PtHZl"
+        },
+        "href": "https://api.spotify.com/v1/albums/5nNp0110T3Fuhqov7PtHZl?locale=*",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b273737c2047733a29a6a66372c4",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e02737c2047733a29a6a66372c4",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00004851737c2047733a29a6a66372c4",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "uri": "spotify:album:5nNp0110T3Fuhqov7PtHZl"
       }
     },
     {
@@ -16294,43 +16368,6 @@
           }
         ],
         "uri": "spotify:album:24E6rDvGDuYFjlGewp4ntF"
-      }
-    },
-    {
-      "added_at": "2015-08-12T08:53:05Z",
-      "album": {
-        "id": "5Ukc6kTFxraBCMGY686oZs",
-        "name": "Sho-Bro",
-        "artists": [
-          {
-            "id": "6vgw0jwJkUnW2NR1rzsQU3",
-            "name": "Chinese Man"
-          }
-        ],
-        "release_date": "2015-03-30",
-        "total_tracks": 7,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/5Ukc6kTFxraBCMGY686oZs"
-        },
-        "href": "https://api.spotify.com/v1/albums/5Ukc6kTFxraBCMGY686oZs?locale=*",
-        "images": [
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000b27392a0d245d894511433b43e21",
-            "height": 640,
-            "width": 640
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00001e0292a0d245d894511433b43e21",
-            "height": 300,
-            "width": 300
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000485192a0d245d894511433b43e21",
-            "height": 64,
-            "width": 64
-          }
-        ],
-        "uri": "spotify:album:5Ukc6kTFxraBCMGY686oZs"
       }
     },
     {
@@ -16812,43 +16849,6 @@
           }
         ],
         "uri": "spotify:album:6nNhlwRGSndwgeATXfLI83"
-      }
-    },
-    {
-      "added_at": "2015-06-09T13:17:20Z",
-      "album": {
-        "id": "0AVPusXNzK1jWwefBiPJ5I",
-        "name": "In Colour",
-        "artists": [
-          {
-            "id": "7A0awCXkE1FtSU8B0qwOJQ",
-            "name": "Jamie xx"
-          }
-        ],
-        "release_date": "2015-06-01",
-        "total_tracks": 11,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/0AVPusXNzK1jWwefBiPJ5I"
-        },
-        "href": "https://api.spotify.com/v1/albums/0AVPusXNzK1jWwefBiPJ5I?locale=*",
-        "images": [
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000b2733ec7a537e47e2c46d154192e",
-            "height": 640,
-            "width": 640
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00001e023ec7a537e47e2c46d154192e",
-            "height": 300,
-            "width": 300
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d000048513ec7a537e47e2c46d154192e",
-            "height": 64,
-            "width": 64
-          }
-        ],
-        "uri": "spotify:album:0AVPusXNzK1jWwefBiPJ5I"
       }
     },
     {
@@ -21355,17 +21355,17 @@
         "href": "https://api.spotify.com/v1/albums/555a8MLNqj0vPL2UQQZrJV?locale=*",
         "images": [
           {
-            "url": "https://i.scdn.co/image/ab67616d0000b273ffb31c87c7df8c0d653bf68e",
+            "url": "https://i.scdn.co/image/ab67616d0000b273308071760b2c099e10aebc3f",
             "height": 640,
             "width": 640
           },
           {
-            "url": "https://i.scdn.co/image/ab67616d00001e02ffb31c87c7df8c0d653bf68e",
+            "url": "https://i.scdn.co/image/ab67616d00001e02308071760b2c099e10aebc3f",
             "height": 300,
             "width": 300
           },
           {
-            "url": "https://i.scdn.co/image/ab67616d00004851ffb31c87c7df8c0d653bf68e",
+            "url": "https://i.scdn.co/image/ab67616d00004851308071760b2c099e10aebc3f",
             "height": 64,
             "width": 64
           }
