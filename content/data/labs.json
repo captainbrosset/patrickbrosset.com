@@ -1,5 +1,13 @@
 [
   {
+    "url": "/lab/svg-is-awesome/",
+    "img": "/lab/svg-is-awesome.svg",
+    "alt": "SVG IS AWESOME starts inside a box and extends past its right edge if the text does not wrap.",
+    "title": "SVG IS AWESOME",
+    "description": "SVG is supposed to support text wrapping using the <code>inline-size</code> property on <code>&lt;text&gt;</code> elements. However, browsers don't implement this yet. Here is a little test case for it. Open the same image in a software like Inkscape to see the text wrap correctly.",
+    "date": "2026-12-16"
+  },
+  {
     "url": "/lab/falling-scroll-progress/",
     "img": "/assets/falling.avif",
     "alt": "A tiny stick figure falling into a black hole with a trail of ever smaller letters A above it.",
