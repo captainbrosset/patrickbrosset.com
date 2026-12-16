@@ -290,7 +290,7 @@ The most important signal here is not any single issue, but the concentration of
   SVG 2 allows `<use>` to reference entire files by omitting the fragment. Unfortunately this is only implemented in Chrome/Edge.
 
 * [Standardize CSS Filters on Inline SVG Elements](https://github.com/web-platform-tests/interop/issues/1104)
-  Applying CSS filter properties to inline SVG elements like `<rect>`, `<path>`, and `<text>` is inconsistent across browsers. While Chrome and Firefox render these filters correctly, Safari fails to apply them, leading to interoperability issues. Elements inside `<svg>` cannot reliably use CSS filters, despite support for filters on the root <svg> element as a whole.
+  Applying CSS filter properties to inline SVG elements like `<rect>`, `<path>`, and `<text>` is inconsistent across browsers. While Chrome and Firefox render these filters correctly, Safari fails to apply them, leading to interoperability issues. Elements inside `<svg>` cannot reliably use CSS filters, despite support for filters on the root `<svg>` element as a whole.
 
 * [CSS selectors should not pierce the shadow root created by the SVG `<use>` element](https://github.com/web-platform-tests/interop/issues/852)
   Some implementations do not encapsulate styles in the SVG `<use>` element, as they do for other shadow trees.
