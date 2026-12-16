@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="168" viewBox="0 0 380 168"
+     role="img" aria-labelledby="svg-is-awesome-title">
+  <title id="svg-is-awesome-title">SVG IS AWESOME text in a box, which may extend past its right edge.</title>
+  <style>
+    rect {
+      fill: none;
+      stroke: black;
+      stroke-width: 4px;
+    }
+
+    text {
+      fill: black;
+      font: 700 36px Arial, Helvetica, sans-serif;
+      line-height: 1.1;
+      inline-size: 198px;
+    }
+  </style>
+  <rect x="12" y="12" width="222" height="144"/>
+  <text x="24" y="65">SVG IS AWESOME</text>
+</svg>
