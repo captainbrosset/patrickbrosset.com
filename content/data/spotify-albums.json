@@ -1,7 +1,303 @@
 {
-  "created_at": "2026-12-15T09:01:49.781Z",
+  "created_at": "2026-12-21T20:31:04.265Z",
   "total_albums": 696,
   "albums": [
+    {
+      "added_at": "2014-10-31T14:23:12Z",
+      "album": {
+        "id": "4ORsCg1x8p80RfW0vXA35N",
+        "name": "Debut",
+        "artists": [
+          {
+            "id": "7w29UYBi0qsHi5RTcv3lmA",
+            "name": "Björk"
+          }
+        ],
+        "release_date": "1993-07-05",
+        "total_tracks": 12,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/4ORsCg1x8p80RfW0vXA35N"
+        },
+        "href": "https://api.spotify.com/v1/albums/4ORsCg1x8p80RfW0vXA35N?locale=*",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b2736a035608384de03ffe9930a3",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e026a035608384de03ffe9930a3",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d000048516a035608384de03ffe9930a3",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "uri": "spotify:album:4ORsCg1x8p80RfW0vXA35N"
+      }
+    },
+    {
+      "added_at": "2014-11-03T15:55:21Z",
+      "album": {
+        "id": "0lUaIHoBEbk85zZz5oZT0y",
+        "name": "Leaflings",
+        "artists": [
+          {
+            "id": "4yvcSjfu4PC0CYQyLy4wSq",
+            "name": "Glass Animals"
+          }
+        ],
+        "release_date": "2012-05-28",
+        "total_tracks": 4,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/0lUaIHoBEbk85zZz5oZT0y"
+        },
+        "href": "https://api.spotify.com/v1/albums/0lUaIHoBEbk85zZz5oZT0y?locale=*",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b2736f38bfb9cc326c47a2e042d1",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e026f38bfb9cc326c47a2e042d1",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d000048516f38bfb9cc326c47a2e042d1",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "uri": "spotify:album:0lUaIHoBEbk85zZz5oZT0y"
+      }
+    },
+    {
+      "added_at": "2014-12-12T13:56:45Z",
+      "album": {
+        "id": "064aNIGBYybBqMhDKUNpE5",
+        "name": "Square Eyes",
+        "artists": [
+          {
+            "id": "167abweXl3demO9x0VMMeJ",
+            "name": "Yodelice"
+          }
+        ],
+        "release_date": "2013-01-01",
+        "total_tracks": 11,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/064aNIGBYybBqMhDKUNpE5"
+        },
+        "href": "https://api.spotify.com/v1/albums/064aNIGBYybBqMhDKUNpE5?locale=*",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b27312d69b27395b9b4508b3534b",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e0212d69b27395b9b4508b3534b",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000485112d69b27395b9b4508b3534b",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "uri": "spotify:album:064aNIGBYybBqMhDKUNpE5"
+      }
+    },
+    {
+      "added_at": "2015-01-18T18:58:51Z",
+      "album": {
+        "id": "7mrSNJuKQiCN6CuG8xBKA4",
+        "name": "Black Robert",
+        "artists": [
+          {
+            "id": "5htFFjQCjr1KoXZ3DHWffN",
+            "name": "Mama Rosin"
+          }
+        ],
+        "release_date": "2009-09-25",
+        "total_tracks": 13,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/7mrSNJuKQiCN6CuG8xBKA4"
+        },
+        "href": "https://api.spotify.com/v1/albums/7mrSNJuKQiCN6CuG8xBKA4?locale=*",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b2731a8123f2a6386a8f9aac8353",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e021a8123f2a6386a8f9aac8353",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d000048511a8123f2a6386a8f9aac8353",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "uri": "spotify:album:7mrSNJuKQiCN6CuG8xBKA4"
+      }
+    },
+    {
+      "added_at": "2015-05-04T13:57:35Z",
+      "album": {
+        "id": "6tYEPB1Pphrg6GABKJ9Wvp",
+        "name": "Limousine",
+        "artists": [
+          {
+            "id": "28TS6lsqvm8EKRdBzMigTh",
+            "name": "Limousine"
+          }
+        ],
+        "release_date": "2006-06-20",
+        "total_tracks": 13,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/6tYEPB1Pphrg6GABKJ9Wvp"
+        },
+        "href": "https://api.spotify.com/v1/albums/6tYEPB1Pphrg6GABKJ9Wvp?locale=*",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b273d889036bca19f771b6397d42",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e02d889036bca19f771b6397d42",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00004851d889036bca19f771b6397d42",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "uri": "spotify:album:6tYEPB1Pphrg6GABKJ9Wvp"
+      }
+    },
+    {
+      "added_at": "2015-08-10T08:17:59Z",
+      "album": {
+        "id": "5ova3wC5M322EJQAEC7Pp7",
+        "name": "Jarryd James EP",
+        "artists": [
+          {
+            "id": "23IZADrJHPStZ6aMxJVq3s",
+            "name": "Jarryd James"
+          }
+        ],
+        "release_date": "2015-08-04",
+        "total_tracks": 4,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/5ova3wC5M322EJQAEC7Pp7"
+        },
+        "href": "https://api.spotify.com/v1/albums/5ova3wC5M322EJQAEC7Pp7?locale=*",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b273578a7ff1bb2f930198240624",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e02578a7ff1bb2f930198240624",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00004851578a7ff1bb2f930198240624",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "uri": "spotify:album:5ova3wC5M322EJQAEC7Pp7"
+      }
+    },
+    {
+      "added_at": "2019-08-28T07:32:47Z",
+      "album": {
+        "id": "5ALFWkqGmrq1pUDyBflijy",
+        "name": "Images of Sigrid",
+        "artists": [
+          {
+            "id": "7Dl9ZgaSmEt7a8aWMlAHXD",
+            "name": "Poni Hoax"
+          }
+        ],
+        "release_date": "2008-07-22",
+        "total_tracks": 17,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/5ALFWkqGmrq1pUDyBflijy"
+        },
+        "href": "https://api.spotify.com/v1/albums/5ALFWkqGmrq1pUDyBflijy?locale=*",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b273149ad4a113e73dcf7a7a9e02",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e02149ad4a113e73dcf7a7a9e02",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00004851149ad4a113e73dcf7a7a9e02",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "uri": "spotify:album:5ALFWkqGmrq1pUDyBflijy"
+      }
+    },
+    {
+      "added_at": "2026-08-08T08:40:27Z",
+      "album": {
+        "id": "2xkZV2Hl1Omi8rk2D7t5lN",
+        "name": "The New Abnormal",
+        "artists": [
+          {
+            "id": "0epOFNiUfyON9EYx7Tpr6V",
+            "name": "The Strokes"
+          }
+        ],
+        "release_date": "2020-04-10",
+        "total_tracks": 9,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/2xkZV2Hl1Omi8rk2D7t5lN"
+        },
+        "href": "https://api.spotify.com/v1/albums/2xkZV2Hl1Omi8rk2D7t5lN?locale=*",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b273e3f1ba3de4659708c25d0f39",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e02e3f1ba3de4659708c25d0f39",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00004851e3f1ba3de4659708c25d0f39",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "uri": "spotify:album:2xkZV2Hl1Omi8rk2D7t5lN"
+      }
+    },
     {
       "added_at": "2015-10-22T09:24:21Z",
       "album": {
@@ -1335,43 +1631,6 @@
       }
     },
     {
-      "added_at": "2026-08-08T08:40:27Z",
-      "album": {
-        "id": "2xkZV2Hl1Omi8rk2D7t5lN",
-        "name": "The New Abnormal",
-        "artists": [
-          {
-            "id": "0epOFNiUfyON9EYx7Tpr6V",
-            "name": "The Strokes"
-          }
-        ],
-        "release_date": "2020-04-10",
-        "total_tracks": 9,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/2xkZV2Hl1Omi8rk2D7t5lN"
-        },
-        "href": "https://api.spotify.com/v1/albums/2xkZV2Hl1Omi8rk2D7t5lN?locale=*",
-        "images": [
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000b273e3f1ba3de4659708c25d0f39",
-            "height": 640,
-            "width": 640
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00001e02e3f1ba3de4659708c25d0f39",
-            "height": 300,
-            "width": 300
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00004851e3f1ba3de4659708c25d0f39",
-            "height": 64,
-            "width": 64
-          }
-        ],
-        "uri": "spotify:album:2xkZV2Hl1Omi8rk2D7t5lN"
-      }
-    },
-    {
       "added_at": "2026-04-14T08:20:15Z",
       "album": {
         "id": "6o86bV7TAt5x4exc2qLDqC",
@@ -1554,43 +1813,6 @@
           }
         ],
         "uri": "spotify:album:3DQueEd1Ft9PHWgovDzPKh"
-      }
-    },
-    {
-      "added_at": "2015-09-10T09:31:26Z",
-      "album": {
-        "id": "6Mvwt8iq0W1yGYL7utALKs",
-        "name": "Stubborn Heart",
-        "artists": [
-          {
-            "id": "08JjmxMZubdna3B9U6rbuf",
-            "name": "Stubborn Heart"
-          }
-        ],
-        "release_date": "2012-11-05",
-        "total_tracks": 11,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/6Mvwt8iq0W1yGYL7utALKs"
-        },
-        "href": "https://api.spotify.com/v1/albums/6Mvwt8iq0W1yGYL7utALKs?locale=*",
-        "images": [
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000b273e9882f709d1d957907311f11",
-            "height": 640,
-            "width": 640
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00001e02e9882f709d1d957907311f11",
-            "height": 300,
-            "width": 300
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00004851e9882f709d1d957907311f11",
-            "height": 64,
-            "width": 64
-          }
-        ],
-        "uri": "spotify:album:6Mvwt8iq0W1yGYL7utALKs"
       }
     },
     {
@@ -8373,43 +8595,6 @@
           }
         ],
         "uri": "spotify:album:6OeByUUIbRxReI7VTyCaQp"
-      }
-    },
-    {
-      "added_at": "2019-08-28T07:32:47Z",
-      "album": {
-        "id": "5ALFWkqGmrq1pUDyBflijy",
-        "name": "Images of Sigrid",
-        "artists": [
-          {
-            "id": "7Dl9ZgaSmEt7a8aWMlAHXD",
-            "name": "Poni Hoax"
-          }
-        ],
-        "release_date": "2008-07-22",
-        "total_tracks": 17,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/5ALFWkqGmrq1pUDyBflijy"
-        },
-        "href": "https://api.spotify.com/v1/albums/5ALFWkqGmrq1pUDyBflijy?locale=*",
-        "images": [
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000b273149ad4a113e73dcf7a7a9e02",
-            "height": 640,
-            "width": 640
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00001e02149ad4a113e73dcf7a7a9e02",
-            "height": 300,
-            "width": 300
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00004851149ad4a113e73dcf7a7a9e02",
-            "height": 64,
-            "width": 64
-          }
-        ],
-        "uri": "spotify:album:5ALFWkqGmrq1pUDyBflijy"
       }
     },
     {
@@ -16149,6 +16334,43 @@
       }
     },
     {
+      "added_at": "2015-09-10T09:31:26Z",
+      "album": {
+        "id": "6Mvwt8iq0W1yGYL7utALKs",
+        "name": "Stubborn Heart",
+        "artists": [
+          {
+            "id": "08JjmxMZubdna3B9U6rbuf",
+            "name": "Stubborn Heart"
+          }
+        ],
+        "release_date": "2012-11-05",
+        "total_tracks": 11,
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/6Mvwt8iq0W1yGYL7utALKs"
+        },
+        "href": "https://api.spotify.com/v1/albums/6Mvwt8iq0W1yGYL7utALKs?locale=*",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d0000b273e9882f709d1d957907311f11",
+            "height": 640,
+            "width": 640
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e02e9882f709d1d957907311f11",
+            "height": 300,
+            "width": 300
+          },
+          {
+            "url": "https://i.scdn.co/image/ab67616d00004851e9882f709d1d957907311f11",
+            "height": 64,
+            "width": 64
+          }
+        ],
+        "uri": "spotify:album:6Mvwt8iq0W1yGYL7utALKs"
+      }
+    },
+    {
       "added_at": "2015-08-24T19:24:07Z",
       "album": {
         "id": "3AgDpo9zTWDttbkAV7NQM4",
@@ -16553,43 +16775,6 @@
           }
         ],
         "uri": "spotify:album:3gA5SPdm6ImoZ1LvLwQLHn"
-      }
-    },
-    {
-      "added_at": "2015-08-10T08:17:59Z",
-      "album": {
-        "id": "5ova3wC5M322EJQAEC7Pp7",
-        "name": "Jarryd James EP",
-        "artists": [
-          {
-            "id": "23IZADrJHPStZ6aMxJVq3s",
-            "name": "Jarryd James"
-          }
-        ],
-        "release_date": "2015-08-04",
-        "total_tracks": 4,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/5ova3wC5M322EJQAEC7Pp7"
-        },
-        "href": "https://api.spotify.com/v1/albums/5ova3wC5M322EJQAEC7Pp7?locale=*",
-        "images": [
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000b273578a7ff1bb2f930198240624",
-            "height": 640,
-            "width": 640
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00001e02578a7ff1bb2f930198240624",
-            "height": 300,
-            "width": 300
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00004851578a7ff1bb2f930198240624",
-            "height": 64,
-            "width": 64
-          }
-        ],
-        "uri": "spotify:album:5ova3wC5M322EJQAEC7Pp7"
       }
     },
     {
@@ -17219,43 +17404,6 @@
           }
         ],
         "uri": "spotify:album:5s8lPeHr4gkj2ZONxf2l33"
-      }
-    },
-    {
-      "added_at": "2015-05-04T13:57:35Z",
-      "album": {
-        "id": "6tYEPB1Pphrg6GABKJ9Wvp",
-        "name": "Limousine",
-        "artists": [
-          {
-            "id": "28TS6lsqvm8EKRdBzMigTh",
-            "name": "Limousine"
-          }
-        ],
-        "release_date": "2006-06-20",
-        "total_tracks": 13,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/6tYEPB1Pphrg6GABKJ9Wvp"
-        },
-        "href": "https://api.spotify.com/v1/albums/6tYEPB1Pphrg6GABKJ9Wvp?locale=*",
-        "images": [
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000b273d889036bca19f771b6397d42",
-            "height": 640,
-            "width": 640
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00001e02d889036bca19f771b6397d42",
-            "height": 300,
-            "width": 300
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00004851d889036bca19f771b6397d42",
-            "height": 64,
-            "width": 64
-          }
-        ],
-        "uri": "spotify:album:6tYEPB1Pphrg6GABKJ9Wvp"
       }
     },
     {
@@ -18628,43 +18776,6 @@
       }
     },
     {
-      "added_at": "2015-01-18T18:58:51Z",
-      "album": {
-        "id": "7mrSNJuKQiCN6CuG8xBKA4",
-        "name": "Black Robert",
-        "artists": [
-          {
-            "id": "5htFFjQCjr1KoXZ3DHWffN",
-            "name": "Mama Rosin"
-          }
-        ],
-        "release_date": "2009-09-25",
-        "total_tracks": 13,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/7mrSNJuKQiCN6CuG8xBKA4"
-        },
-        "href": "https://api.spotify.com/v1/albums/7mrSNJuKQiCN6CuG8xBKA4?locale=*",
-        "images": [
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000b2731a8123f2a6386a8f9aac8353",
-            "height": 640,
-            "width": 640
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00001e021a8123f2a6386a8f9aac8353",
-            "height": 300,
-            "width": 300
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d000048511a8123f2a6386a8f9aac8353",
-            "height": 64,
-            "width": 64
-          }
-        ],
-        "uri": "spotify:album:7mrSNJuKQiCN6CuG8xBKA4"
-      }
-    },
-    {
       "added_at": "2015-01-16T09:35:32Z",
       "album": {
         "id": "3VisGk4cmC5jB78Uu3mR0T",
@@ -18884,43 +18995,6 @@
           }
         ],
         "uri": "spotify:album:2jEe28ozps0fwXmQEyH1vQ"
-      }
-    },
-    {
-      "added_at": "2014-12-12T13:56:45Z",
-      "album": {
-        "id": "064aNIGBYybBqMhDKUNpE5",
-        "name": "Square Eyes",
-        "artists": [
-          {
-            "id": "167abweXl3demO9x0VMMeJ",
-            "name": "Yodelice"
-          }
-        ],
-        "release_date": "2013-01-01",
-        "total_tracks": 11,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/064aNIGBYybBqMhDKUNpE5"
-        },
-        "href": "https://api.spotify.com/v1/albums/064aNIGBYybBqMhDKUNpE5?locale=*",
-        "images": [
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000b27312d69b27395b9b4508b3534b",
-            "height": 640,
-            "width": 640
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00001e0212d69b27395b9b4508b3534b",
-            "height": 300,
-            "width": 300
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000485112d69b27395b9b4508b3534b",
-            "height": 64,
-            "width": 64
-          }
-        ],
-        "uri": "spotify:album:064aNIGBYybBqMhDKUNpE5"
       }
     },
     {
@@ -19372,43 +19446,6 @@
       }
     },
     {
-      "added_at": "2014-11-03T15:55:21Z",
-      "album": {
-        "id": "0lUaIHoBEbk85zZz5oZT0y",
-        "name": "Leaflings",
-        "artists": [
-          {
-            "id": "4yvcSjfu4PC0CYQyLy4wSq",
-            "name": "Glass Animals"
-          }
-        ],
-        "release_date": "2012-05-28",
-        "total_tracks": 4,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/0lUaIHoBEbk85zZz5oZT0y"
-        },
-        "href": "https://api.spotify.com/v1/albums/0lUaIHoBEbk85zZz5oZT0y?locale=*",
-        "images": [
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000b2736f38bfb9cc326c47a2e042d1",
-            "height": 640,
-            "width": 640
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00001e026f38bfb9cc326c47a2e042d1",
-            "height": 300,
-            "width": 300
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d000048516f38bfb9cc326c47a2e042d1",
-            "height": 64,
-            "width": 64
-          }
-        ],
-        "uri": "spotify:album:0lUaIHoBEbk85zZz5oZT0y"
-      }
-    },
-    {
       "added_at": "2014-11-03T14:19:55Z",
       "album": {
         "id": "2ipSXAsBLmvEeVKKbRAL7i",
@@ -19480,43 +19517,6 @@
           }
         ],
         "uri": "spotify:album:4Wb9gUjTFvEb8xPp8Spc6r"
-      }
-    },
-    {
-      "added_at": "2014-10-31T14:23:12Z",
-      "album": {
-        "id": "4ORsCg1x8p80RfW0vXA35N",
-        "name": "Debut",
-        "artists": [
-          {
-            "id": "7w29UYBi0qsHi5RTcv3lmA",
-            "name": "Björk"
-          }
-        ],
-        "release_date": "1993-07-05",
-        "total_tracks": 12,
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/4ORsCg1x8p80RfW0vXA35N"
-        },
-        "href": "https://api.spotify.com/v1/albums/4ORsCg1x8p80RfW0vXA35N?locale=*",
-        "images": [
-          {
-            "url": "https://i.scdn.co/image/ab67616d0000b2736a035608384de03ffe9930a3",
-            "height": 640,
-            "width": 640
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d00001e026a035608384de03ffe9930a3",
-            "height": 300,
-            "width": 300
-          },
-          {
-            "url": "https://i.scdn.co/image/ab67616d000048516a035608384de03ffe9930a3",
-            "height": 64,
-            "width": 64
-          }
-        ],
-        "uri": "spotify:album:4ORsCg1x8p80RfW0vXA35N"
       }
     },
     {

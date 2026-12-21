@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-15T09:01:49.998Z",
+  "created_at": "2026-12-21T20:31:04.563Z",
   "total_playlists": 20,
   "playlists": [
     {
@@ -16,7 +16,7 @@
         }
       },
       "tracks": {
-        "total": 47,
+        "total": 50,
         "href": "https://api.spotify.com/v1/playlists/5L3ltsrSdrgVgzsaKvs0e9/tracks"
       },
       "external_urls": {
@@ -86,7 +86,7 @@
       "images": [
         {
           "height": null,
-          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8492ad2ff872d6819e78d003e6",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8492ad2ff872d6819e78d003e6",
           "width": null
         }
       ],
@@ -206,7 +206,7 @@
       "images": [
         {
           "height": null,
-          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8482cb05a897bd0cc5f8e091ca",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8482cb05a897bd0cc5f8e091ca",
           "width": null
         }
       ],
@@ -266,7 +266,7 @@
       "images": [
         {
           "height": null,
-          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da844e6693605109e561a55fb720",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da844e6693605109e561a55fb720",
           "width": null
         }
       ],
@@ -356,7 +356,7 @@
       "images": [
         {
           "height": null,
-          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da848858811e31234c99676e09a0",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da848858811e31234c99676e09a0",
           "width": null
         }
       ],
@@ -386,7 +386,7 @@
       "images": [
         {
           "height": null,
-          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da844d30f15cbada73f86a388a95",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da844d30f15cbada73f86a388a95",
           "width": null
         }
       ],
@@ -456,7 +456,7 @@
       "images": [
         {
           "height": null,
-          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8418a5b897e0f12d8ab32baac1",
+          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8418a5b897e0f12d8ab32baac1",
           "width": null
         }
       ],
@@ -486,7 +486,7 @@
       "images": [
         {
           "height": null,
-          "url": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84033291fd522e57f4855e090c",
+          "url": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84033291fd522e57f4855e090c",
           "width": null
         }
       ],
